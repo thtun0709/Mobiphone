@@ -1,0 +1,35 @@
+:root {
+  --header-h: 74px;
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (max-width: 960px) {
+  :root {
+    --header-h: 66px;
+  }
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  color: #334155;
+  overflow-x: clip;
+  scroll-behavior: smooth;
+}
+
+#root {
+  width: 100%;
+  min-height: 100svh;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  padding-top: var(--header-h);
+}
