@@ -35,9 +35,33 @@ const MOBIFONE_LOGO = (
 );
 
 export function SiteHeader({ onOpenOffer }) {
-  const [activeNav, setActiveNav] = useState('nganh-nghe');
+  const [activeNav, setActiveNav] = useState('thuc-trang');
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+
+  useEffect(() => {
+    const sections = NAV_ITEMS.map((item) => document.getElementById(item.id)).filter(
+      Boolean
+    );
+    if (sections.length === 0 || typeof IntersectionObserver === 'undefined') {
+      return undefined;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+        if (visible?.target?.id) {
+          setActiveNav(visible.target.id);
+        }
+      },
+      { rootMargin: '-25% 0px -45% 0px', threshold: [0.15, 0.4, 0.7] }
+    );
+
+    sections.forEach((sec) => observer.observe(sec));
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     const onScroll = () => {
