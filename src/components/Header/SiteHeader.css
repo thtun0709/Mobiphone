@@ -81,14 +81,14 @@
   justify-content: center;
   background: #ffffff;
   border-radius: 8px;
-  padding: 5px 11px 4px;
+  padding: 7px 12px;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.16);
   flex-shrink: 0;
 }
 
 .sh-brand__svg {
-  width: 96px;
-  height: 20px;
+  width: 108px;
+  height: auto;
   display: block;
 }
 
@@ -355,8 +355,8 @@
   }
 
   .sh-brand__svg {
-    width: 84px;
-    height: 18px;
+    width: 90px;
+    height: auto;
   }
 
   .sh-brand__unit {

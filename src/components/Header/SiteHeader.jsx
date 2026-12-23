@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import mobifoneLogo from '../../assets/MobiFone_logo.svg';
 import './SiteHeader.css';
 
 const NAV_ITEMS = [
@@ -9,30 +10,6 @@ const NAV_ITEMS = [
   { id: 'dau-ra', label: '07 Đầu ra', href: '#dau-ra' },
   { id: 'faq', label: 'FAQ', href: '#faq' },
 ];
-
-/* Self-hosted crisp MobiFone wordmark SVG (no external Wikimedia hotlink) */
-const MOBIFONE_LOGO = (
-  <svg
-    className="sh-brand__svg"
-    viewBox="0 0 132 26"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-    aria-label="MobiFone"
-  >
-    <text
-      x="66"
-      y="20"
-      textAnchor="middle"
-      fontFamily="'Be Vietnam Pro', system-ui, -apple-system, sans-serif"
-      fontSize="21"
-      fontWeight="800"
-      letterSpacing="-0.6"
-    >
-      <tspan fill="#0060AF">mobi</tspan>
-      <tspan fill="#E52521">fone</tspan>
-    </text>
-  </svg>
-);
 
 export function SiteHeader({ onOpenOffer }) {
   const [activeNav, setActiveNav] = useState('thuc-trang');
@@ -109,7 +86,15 @@ export function SiteHeader({ onOpenOffer }) {
       <div className="sh-container">
         {/* Left: MobiFone Logo + Cyber Security */}
         <a href="#top" className="sh-brand" aria-label="MobiFone Cyber Security — Trang chủ">
-          <span className="sh-brand__badge">{MOBIFONE_LOGO}</span>
+          <span className="sh-brand__badge">
+            <img
+              src={mobifoneLogo}
+              alt="MobiFone"
+              className="sh-brand__svg"
+              width="108"
+              height="17"
+            />
+          </span>
           <span className="sh-brand__divider" aria-hidden="true" />
           <span className="sh-brand__unit">Cyber Security</span>
         </a>
