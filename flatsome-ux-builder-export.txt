@@ -1,0 +1,1591 @@
+<!-- ==========================================================================
+  MOBIFONE CYBER SECURITY — PENTEST LANDING PAGE (FLATSOME UX BUILDER EXPORT)
+  Chuyển đổi đầy đủ từ dự án React @project-test sang định dạng Flatsome Shortcode
+  Cách dùng trên WordPress:
+  1. Mở trang chỉnh sửa (Edit Page) -> chuyển sang tab "Văn bản" (Text / Code).
+  2. Copy toàn bộ nội dung file này (trừ đoạn chú thích này nếu muốn) và dán vào.
+  3. Giữ nguyên ảnh Media Library (13034, 12977, 13056..13048), [contact-form-7 id="12939"],
+     [accordion], [blog_posts]. Nếu Flatsome lọc thẻ <script> trong bài viết, chuyển khối
+     <script> cuối file vào: Flatsome -> Advanced -> Global Settings -> Footer Scripts.
+========================================================================== -->
+
+[ux_html]
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap');
+:root{--mf-header-h:74px;--mf-font:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--mf-ink:#0a1638;--mf-body:#334155;--mf-muted:#475569;--mf-blue:#005ce6;--mf-red:#e02828}
+html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:var(--mf-header-h)}
+#thuc-trang,#so-sanh,#nganh-nghe,#quy-trinh,#dau-ra,#dang-ky,#faq,#tin-moi-nhat{scroll-margin-top:calc(var(--mf-header-h) + 18px)!important}
+body{overflow-x:clip}
+.mp-v2{font-family:var(--mf-font)!important;color:var(--mf-body);box-sizing:border-box}
+.mp-v2 *,.mp-v2 *::before,.mp-v2 *::after{box-sizing:border-box}
+.mp-v2 p:empty{display:none!important}
+.mp-v2 .button{margin:0!important;text-transform:none!important}
+/* 1. FIXED STICKY HEADER */
+.mp-v2-nav{position:fixed!important;top:0;left:0;right:0;z-index:999!important;background:rgba(5,21,48,.95)!important;border-bottom:1px solid rgba(255,255,255,.1);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:box-shadow .22s ease,background-color .22s ease}
+.mp-v2-nav.is-scrolled{box-shadow:0 10px 30px rgba(2,10,26,.32);background:rgba(4,17,40,.94)!important}
+.mf-sh-container{max-width:1220px;height:74px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px}
+.mf-sh-brand{justify-self:start;display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.mf-sh-badge{display:inline-flex;align-items:center;background:#fff;border-radius:8px;padding:7px 12px;box-shadow:0 2px 10px rgba(0,0,0,.16)}
+.mf-sh-badge img{width:108px;height:auto;display:block}
+.mf-sh-div{width:1px;height:20px;background:rgba(255,255,255,.22)}
+.mf-sh-unit{font-size:14.5px;font-weight:600;color:#f8fafc;white-space:nowrap}
+.mf-sh-nav{justify-self:center;display:flex;align-items:center;gap:6px}
+.mf-sh-link{position:relative;display:inline-flex;align-items:center;height:38px;padding:0 13px;border-radius:8px;text-decoration:none!important;font-size:14px;font-weight:500;color:rgba(241,245,249,.84)!important;white-space:nowrap;transition:color .2s ease,background-color .22s ease,box-shadow .22s ease}
+.mf-sh-link::after{content:'';position:absolute;left:13px;right:13px;bottom:4px;height:2.5px;border-radius:999px;background:linear-gradient(90deg,#38bdf8 0%,#60a5fa 100%);box-shadow:0 0 10px rgba(56,189,248,.55);transform:scaleX(0);transform-origin:center;transition:transform .26s cubic-bezier(.22,1,.36,1)}
+.mf-sh-link:hover{color:#fff!important;background:rgba(255,255,255,.08)}
+.mf-sh-link.is-active{color:#fff!important;background:rgba(56,189,248,.13);box-shadow:inset 0 0 0 1px rgba(125,211,252,.22)}
+.mf-sh-link.is-active::after{transform:scaleX(1)}
+.mf-sh-actions{justify-self:end;display:inline-flex;align-items:center;gap:10px}
+.mf-sh-cta{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 20px;border-radius:10px;background:#e02828;color:#fff!important;font-size:14px;font-weight:600;text-decoration:none!important;white-space:nowrap;box-shadow:0 6px 18px rgba(224,40,40,.28);transition:background-color .18s ease,transform .18s ease,box-shadow .22s ease}
+.mf-sh-cta:hover{background:#c81e1e;transform:translateY(-1px)}
+.mf-sh-cta.is-active{background:#dc2626;box-shadow:0 0 0 2.5px rgba(255,255,255,.82),0 8px 24px rgba(224,40,40,.46)}
+.mf-sh-burger{display:none;width:42px;height:42px;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);color:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.mf-sh-burger span{width:18px;height:2px;background:#fff;border-radius:99px;display:block}
+.mf-sh-drawer{display:none;background:#061836;border-top:1px solid rgba(255,255,255,.1);padding:12px 20px 18px}
+.mf-sh-drawer.is-open{display:block}
+.mf-sh-drawer a{display:block;padding:11px 12px;color:#e2e8f0!important;text-decoration:none!important;font-size:15px;font-weight:500;border-radius:8px;transition:background-color .18s ease,color .18s ease}
+.mf-sh-drawer a:hover,.mf-sh-drawer a.is-active{background:rgba(56,189,248,.14);color:#fff!important}
+/* 2. HERO — OPTION A: SEAMLESS DEEP NAVY + LUMINOUS CENTERED CYBER SHIELD BACKDROP (MOBILE + LAPTOP) */
+.mp-v2-hero{position:relative;margin-top:var(--mf-header-h);min-height:calc(100svh - var(--mf-header-h));display:flex;flex-direction:column;justify-content:center;background:radial-gradient(760px 480px at 50% 42%,rgba(0,104,255,.30) 0%,rgba(14,58,138,.18) 46%,rgba(5,21,48,0) 76%),linear-gradient(180deg,#051530 0%,#071f4a 54%,#051530 100%)!important;padding:38px 24px 32px!important;border-bottom:1px solid rgba(56,189,248,.16);overflow:hidden;color:#f8fafc}
+.mf-hero-inner{position:relative;z-index:2;max-width:1200px;width:100%;margin:0 auto}
+.mf-hero-center{max-width:960px;margin:0 auto;text-align:center}
+.mf-pill{display:inline-flex;align-items:center;gap:11px;padding:5px 16px 5px 6px;border-radius:999px;background:rgba(12,38,84,.82);border:1px solid rgba(125,211,252,.38);color:#e0f2fe;font-size:11.5px;font-weight:700;letter-spacing:.05em;margin-bottom:18px;box-shadow:0 8px 24px rgba(0,12,36,.34);backdrop-filter:blur(10px)}
+.mf-vhcmc-chip{display:inline-flex;align-items:center;justify-content:center;padding:4px 11px;border-radius:999px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.18);flex-shrink:0}
+.mf-vhcmc-chip img{height:30px;width:auto;display:block;object-fit:contain}
+.mf-pill-sep{width:1px;height:18px;background:rgba(148,163,184,.36);flex-shrink:0}
+.mf-h1{margin:0 auto 16px!important;display:flex;flex-direction:column;gap:5px;font-size:clamp(24px,3vw,42px)!important;font-weight:800!important;line-height:1.2!important;letter-spacing:-.022em;color:#fff!important;text-shadow:0 4px 24px rgba(3,12,28,.65)}
+.mf-h1-accent{background:linear-gradient(90deg,#60a5fa 0%,#38bdf8 55%,#bae6fd 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mf-hero-sub{margin:0 auto 26px!important;max-width:650px;font-size:16px;line-height:1.65;color:#cbd5e1;text-shadow:0 2px 16px rgba(3,12,28,.6)}
+.mf-hero-sub strong{color:#fff;font-weight:700}
+.mf-discount{color:#fde047!important;font-weight:800!important}
+.mf-domain-bar{width:100%;max-width:600px;margin:0 auto 18px;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 18px;border-radius:14px;background:rgba(255,255,255,.97);border:1.5px solid rgba(186,230,253,.55);box-shadow:0 18px 44px rgba(2,10,26,.45),0 0 0 1px rgba(56,189,248,.16);transition:border-color .2s ease,box-shadow .2s ease}
+.mf-domain-bar:focus-within{border-color:#38bdf8;box-shadow:0 0 0 4px rgba(56,189,248,.22),0 18px 44px rgba(0,24,68,.5)}
+.mf-domain-bar input{flex:1;min-width:0;height:44px;border:none!important;background:transparent!important;color:#0a1638!important;font-size:14.5px;box-shadow:none!important;margin:0!important;padding:0 6px!important}
+.mf-domain-bar input::placeholder{color:#64748b}
+.mf-domain-bar button{flex-shrink:0;min-height:44px;padding:0 24px;border:none;border-radius:10px;background:#005ce6;color:#fff;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap;box-shadow:0 8px 20px rgba(0,92,230,.32);transition:background-color .18s ease,transform .18s ease}
+.mf-domain-bar button:hover{background:#0048b8;transform:translateY(-1px)}
+.mf-proof-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 24px;margin:0;padding:0;list-style:none;color:#e2e8f0;font-size:13.5px;font-weight:500}
+.mf-proof-row li{display:inline-flex;align-items:center;gap:6px}
+.mf-proof-row svg{color:#34d399;flex-shrink:0}
+.mf-shield-bg{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);width:clamp(440px,48vw,610px);height:clamp(440px,48vw,610px);z-index:1;pointer-events:none;user-select:none}
+.mf-shield-svg{width:100%;height:100%;display:block;overflow:visible;filter:drop-shadow(0 0 32px rgba(0,104,255,.32))}
+.mf-sh-wave{transform-origin:240px 240px;animation:mfShieldWave 4.6s ease-in-out infinite}
+.mf-sh-wave--2{animation-delay:2.3s}
+.mf-sh-trace{stroke-dasharray:170 1120;animation:mfShieldTrace 5.2s linear infinite}
+.mf-sh-trace--2{stroke-dasharray:120 1170;animation:mfShieldTrace 5.2s linear infinite;animation-delay:-2.6s}
+.mf-sh-core{transform-origin:240px 240px;animation:mfShieldFloat 6s ease-in-out infinite}
+.mf-sh-sweep{animation:mfShieldSweep 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes mfShieldWave{0%{transform:scale(.96);opacity:.55}55%{transform:scale(1.07);opacity:.16}100%{transform:scale(1.13);opacity:0}}
+@keyframes mfShieldTrace{0%{stroke-dashoffset:1290}100%{stroke-dashoffset:0}}
+@keyframes mfShieldFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes mfShieldSweep{0%,18%{transform:translateX(-340px)}68%,100%{transform:translateX(420px)}}
+.mf-trust-strip{margin-top:40px;padding-top:24px;border-top:1px solid rgba(148,163,184,.18);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;text-align:left}
+.mf-trust-item{display:flex;align-items:flex-start;gap:12px}
+.mf-trust-icon{width:36px;height:36px;border-radius:10px;background:rgba(56,189,248,.12);border:1px solid rgba(125,211,252,.26);color:#7dd3fc;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.mf-trust-item h3{margin:0 0 2px!important;font-size:13.5px!important;font-weight:700!important;color:#fff!important;line-height:1.35}
+.mf-trust-item p{margin:0!important;font-size:12.5px;line-height:1.45;color:#cbd5e1}
+/* 3. RISK SECTION (DEEP RED #EF4444 / #DC2626) */
+.mp-v2-risk{scroll-margin-top:var(--mf-header-h);background:#fff!important;padding:56px 24px!important}
+.mf-wrap{max-width:1200px;margin:0 auto}
+.mf-alert-card{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(260px,.65fr);gap:28px;align-items:center;padding:34px;border-radius:20px;background:linear-gradient(135deg,#061838 0%,#0b2654 100%);color:#fff;margin-bottom:20px}
+.mf-alert-eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;color:#7dd3fc;margin-bottom:10px}
+.mf-alert-card h2{margin:0 0 12px!important;font-size:clamp(22px,2.4vw,32px)!important;font-weight:700!important;line-height:1.25!important;color:#fff!important}
+.mf-alert-card h2 span{color:#ef4444!important}
+.mf-alert-card p{margin:0!important;font-size:15px;line-height:1.65;color:#cbd5e1}
+.mf-alert-card p strong{color:#fff}
+.mf-stat-box{padding:22px 24px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);text-align:center}
+.mf-stat-num{font-size:clamp(34px,3.5vw,46px);font-weight:800;line-height:1.05;color:#ef4444;margin-bottom:6px}
+.mf-stat-box h3{margin:0 0 4px!important;font-size:13px!important;font-weight:700!important;letter-spacing:.06em;color:#fff!important;text-transform:uppercase}
+.mf-stat-box p{font-size:12.5px;color:#cbd5e1}
+.mf-risk-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:20px}
+.mf-risk-card{padding:22px 20px;border-radius:16px;background:#fafcff;border:1px solid #e2e8f0;transition:box-shadow .2s ease,border-color .2s ease}
+.mf-risk-card:hover{background:#fff;border-color:#cbd5e1;box-shadow:0 12px 28px rgba(10,22,56,.06)}
+.mf-risk-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.mf-risk-icon{width:36px;height:36px;border-radius:9px;background:#fee2e2;color:#dc2626;display:inline-flex;align-items:center;justify-content:center}
+.mf-risk-badge{font-size:11px;font-weight:700;letter-spacing:.05em;color:#b91c1c;background:#fee2e2;padding:4px 8px;border-radius:6px}
+.mf-risk-card h3{margin:0 0 8px!important;font-size:15.5px!important;font-weight:700!important;line-height:1.38;color:#0a1638!important}
+.mf-risk-card p{margin:0!important;font-size:13.5px;line-height:1.6;color:#475569}
+.mf-risk-callout{display:flex;align-items:center;gap:14px;padding:16px 20px;border-radius:12px;background:#f0f6ff;border:1px solid #cfe0fc;margin-bottom:20px}
+.mf-risk-callout i{width:26px;height:26px;border-radius:999px;background:#005ce6;color:#fff;font-style:normal;font-weight:800;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.mf-risk-callout p{margin:0!important;font-size:14.5px;font-weight:600;color:#0a1638}
+.mf-risk-banner img{border-radius:18px;box-shadow:0 14px 34px rgba(10,22,56,.1);width:100%}
+/* 4. 2 PLANS — STYLE 2 EXECUTIVE 50/50 + ELEVATION SHADOW + FLAME BADGE */
+.mp-v2-plans{scroll-margin-top:var(--mf-header-h);min-height:calc(100svh - var(--mf-header-h));display:flex;flex-direction:column;justify-content:center;background:#f6f8fb!important;padding:32px 24px 36px!important}
+.mf-pl-head{text-align:center;max-width:780px;margin:0 auto 28px}
+.mf-pl-head h2{margin:0 0 10px!important;font-size:clamp(24px,2.7vw,36px)!important;font-weight:700!important;line-height:1.2;color:#0a1638!important}
+.mf-pl-head p{margin:0!important;font-size:15px;line-height:1.6;color:#475569}
+.mf-pl-grid{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.mf-pl-card{position:relative;border-radius:18px;background:#fbfcfe;border:1px solid #dce4f0;cursor:pointer;isolation:isolate;transition:transform .36s cubic-bezier(.22,1,.36,1),background-color .28s ease,border-color .28s ease}
+.mf-pl-shadow{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;opacity:0;box-shadow:0 28px 60px -14px rgba(10,22,56,.14),0 12px 26px -8px rgba(0,92,230,.12),0 0 0 1px rgba(0,92,230,.14);transition:opacity .38s ease}
+.mf-pl-sheen{position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,18%),rgba(0,92,230,.065),transparent 65%);transition:opacity .32s ease}
+.mf-pl-topline{position:absolute;top:-1px;left:20px;right:20px;height:2.5px;border-radius:999px;background:linear-gradient(90deg,#005ce6,#2563eb);transform:scaleX(0);opacity:0;transition:transform .38s ease,opacity .26s ease}
+.mf-pl-card:hover,.mf-pl-card.is-selected{background:#fff;border-color:#005ce6;transform:translateY(-6px)}
+.mf-pl-card:hover .mf-pl-shadow,.mf-pl-card.is-selected .mf-pl-shadow{opacity:1}
+.mf-pl-card:hover .mf-pl-sheen,.mf-pl-card.is-selected .mf-pl-sheen{opacity:1}
+.mf-pl-card:hover .mf-pl-topline,.mf-pl-card.is-selected .mf-pl-topline{transform:scaleX(1);opacity:1}
+.mf-pl-inner{position:relative;height:100%;padding:26px 28px 28px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.mf-pl-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:1px solid #e9eef6}
+.mf-pl-code{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#005ce6}
+.mf-pl-tag{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;padding:5px 11px;border-radius:6px;background:#f1f5f9;color:#475569}
+@keyframes mfHotPulse{0%,100%{box-shadow:0 4px 12px rgba(255,86,64,.35),0 0 0 0 rgba(255,92,64,.45);filter:brightness(1)}50%{box-shadow:0 6px 18px rgba(255,86,64,.52),0 0 0 6px rgba(255,92,64,0);filter:brightness(1.07)}}
+@keyframes mfFlameFlicker{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-1px) scale(1.12)}}
+.mf-pl-tag--hot{border-radius:999px;padding:5px 13px;background:linear-gradient(90deg,#ff8528 0%,#ff5450 100%);color:#fff;letter-spacing:.03em;animation:mfHotPulse 1.8s ease-in-out infinite}
+.mf-pl-tag--hot svg{animation:mfFlameFlicker 1.2s ease-in-out infinite}
+.mf-pl-title{margin:18px 0 6px!important;font-size:21px!important;font-weight:700!important;color:#0a1638!important;line-height:1.3}
+.mf-pl-sub{margin:0!important;font-size:14px;color:#475569}
+.mf-pl-specs{margin:20px 0 0;border-top:1px solid #edf2f7}
+.mf-pl-row{display:grid;grid-template-columns:minmax(140px,.85fr) minmax(0,1.15fr);gap:14px;padding:12px 0;border-bottom:1px solid #edf2f7;font-size:14px}
+.mf-pl-dt{font-size:12.5px;color:#64748b;font-weight:500}
+.mf-pl-dd{margin:0;color:#334155}
+.mf-pl-dd.is-strong{font-weight:600;color:#0a1638}
+.mf-pl-dd.is-best{font-weight:700;color:#005ce6}
+.mf-pl-dd.is-safe{font-weight:600;color:#047857}
+.mf-pl-cta{display:inline-flex;width:100%;min-height:46px;align-items:center;justify-content:center;border-radius:10px;font-size:14.5px;font-weight:600;text-decoration:none!important;background:#fff;color:#0a1638!important;border:1.5px solid #cbd5e1;transition:background-color .22s ease,color .22s ease,border-color .22s ease,box-shadow .24s ease,transform .2s ease}
+.mf-pl-cta:hover{background:#005ce6!important;color:#fff!important;border-color:#005ce6!important;box-shadow:0 10px 22px rgba(0,92,230,.24);transform:translateY(-1px)}
+/* 5. MID PROMO BANNER */
+.mp-v2-promo{background:#fff!important;padding:24px 24px 8px!important}
+.mf-promo-card{max-width:1200px;margin:0 auto;padding:30px 36px;border-radius:20px;background:linear-gradient(135deg,#061838 0%,#0d2c63 100%);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:26px}
+.mf-promo-copy{flex:1;min-width:0}
+.mf-promo-logo{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border-radius:14px;background:#fff;box-shadow:0 12px 28px rgba(2,10,26,.28)}
+.mf-promo-logo img{height:44px;width:auto;display:block;object-fit:contain}
+.mf-promo-card h2{margin:6px 0 8px!important;font-size:clamp(21px,2.3vw,30px)!important;color:#fff!important;font-weight:700!important}
+.mf-promo-card p{margin:0!important;font-size:14.5px;color:#cbd5e1}
+.mf-promo-btn{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 24px;border-radius:10px;background:#e02828;color:#fff!important;font-size:14.5px;font-weight:700;text-decoration:none!important;white-space:nowrap;box-shadow:0 8px 20px rgba(224,40,40,.3)}
+.mf-promo-btn:hover{background:#c81e1e}
+/* 6. 5 CUSTOMER SEGMENTS — EXPANDING SPOTLIGHT DECK (OPTION 2 REFINED UI) */
+.mp-v2-segments{scroll-margin-top:var(--mf-header-h);min-height:calc(100svh - var(--mf-header-h));display:flex;flex-direction:column;justify-content:center;background:#fff!important;padding:28px 24px 34px!important}
+.mf-seg-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:24px}
+.mf-seg-eyebrow{margin:0 0 6px!important;font-size:13px;font-weight:700;letter-spacing:.08em;color:#005ce6}
+.mf-seg-head h2{margin:0!important;font-size:clamp(28px,3vw,40px)!important;font-weight:700!important;line-height:1.18;color:#0a1638!important}
+.mf-seg-consult{flex-shrink:0;display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;color:#0a1638!important;font-size:14px;font-weight:600;text-decoration:none!important;transition:border-color .2s ease,color .2s ease,box-shadow .2s ease}
+.mf-seg-consult:hover{border-color:#005ce6;color:#005ce6!important;background:#f8fbff;box-shadow:0 6px 18px rgba(0,92,230,.08)}
+.mf-deck{display:flex;gap:14px;height:368px;align-items:stretch}
+.mf-panel{position:relative;flex:1 1 0%;min-width:0;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;background:#f7f9fc;border:1px solid #e2e8f0;transition:flex-grow .48s cubic-bezier(.22,1,.36,1),border-color .26s ease,box-shadow .36s ease,background-color .26s ease}
+.mf-panel::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--p-accent,#005ce6);transform:scaleX(0);transform-origin:left;transition:transform .34s cubic-bezier(.22,1,.36,1);z-index:2}
+.mf-panel:not(.is-active):hover{background:#fff;border-color:#cbd5e1;box-shadow:0 12px 28px rgba(10,22,56,.07)}
+.mf-panel:not(.is-active):hover::before,.mf-panel.is-active::before{transform:scaleX(1)}
+.mf-panel.is-active{flex:3.5 1 0%;background:#fff;border:1.5px solid var(--p-accent,#005ce6);box-shadow:0 22px 48px rgba(10,22,56,.09);cursor:default}
+.mf-panel--urgent{background:linear-gradient(155deg,#991b1b 0%,#5c0b12 100%)!important;border:1.5px solid #dc2626!important;color:#fff!important;box-shadow:0 18px 40px rgba(153,27,27,.24)}
+.mf-panel--urgent::before{background:linear-gradient(90deg,#fca5a5,#ef4444,#fca5a5)}
+.mf-panel__top{padding:20px 22px 0;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.mf-panel__num{font-size:13.5px;font-weight:800;letter-spacing:.04em;color:#64748b;font-variant-numeric:tabular-nums}
+.mf-panel.is-active .mf-panel__num{color:var(--p-accent,#005ce6)}
+.mf-panel--urgent .mf-panel__num{color:#fecdd3!important}
+.mf-panel__dot{width:8px;height:8px;border-radius:999px;background:var(--p-accent,#005ce6);opacity:.45;transition:opacity .22s ease,transform .22s ease}
+.mf-panel:hover .mf-panel__dot{opacity:1;transform:scale(1.15)}
+.mf-panel.is-active .mf-panel__dot{display:none}
+.mf-panel__tag{display:none;align-items:center;padding:4px 11px;border-radius:999px;background:var(--p-tint,#eef4ff);color:var(--p-accent,#005ce6);font-size:11.5px;font-weight:700;white-space:nowrap}
+.mf-panel.is-active .mf-panel__tag{display:inline-flex}
+.mf-panel__alert{display:inline-flex;align-items:center;gap:7px;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);color:#fff;font-size:11.5px;font-weight:700;white-space:nowrap}
+.mf-panel:not(.is-active) .mf-panel__alert{padding:5px 7px}
+.mf-panel:not(.is-active) .mf-panel__alert span{display:none}
+.mf-panel__alert i{width:7px;height:7px;border-radius:999px;background:#fda4af;display:inline-block;animation:mfPulseDot 1.8s ease-in-out infinite}
+@keyframes mfPulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+.mf-panel__rail{flex:1;padding:12px 18px 22px;display:flex;flex-direction:column;justify-content:space-between}
+.mf-panel.is-active .mf-panel__rail{display:none}
+.mf-panel__rail-mid{flex:1;display:flex;align-items:center;justify-content:center}
+.mf-panel__rail-ico{width:54px;height:54px;border-radius:16px;background:var(--p-tint,#eef4ff);border:1px solid rgba(15,23,42,.06);color:var(--p-accent,#005ce6);display:inline-flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(10,22,56,.06);transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s ease}
+.mf-panel:not(.is-active):hover .mf-panel__rail-ico{transform:translateY(-3px) scale(1.05);box-shadow:0 12px 24px rgba(10,22,56,.11)}
+.mf-panel--urgent .mf-panel__rail-ico{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.24);color:#fff;box-shadow:none}
+.mf-panel__rail-foot{display:flex;flex-direction:column;gap:4px}
+.mf-panel__rail-txt{font-size:15px;font-weight:700;line-height:1.32;color:#0a1638}
+.mf-panel__rail-sub{font-size:11.5px;font-weight:500;line-height:1.35;color:#64748b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mf-panel--urgent .mf-panel__rail-txt{color:#fff}
+.mf-panel--urgent .mf-panel__rail-sub{color:#fecdd3}
+.mf-panel__body{display:none;flex-direction:column;flex:1;padding:14px 26px 24px;gap:18px;animation:mfPanelFade .34s cubic-bezier(.22,1,.36,1)}
+@keyframes mfPanelFade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.mf-panel.is-active .mf-panel__body{display:flex}
+.mf-panel__vis{flex:1;display:flex;flex-direction:column;justify-content:center;border-radius:14px;background:var(--p-tint,#eef4ff);border:1px solid rgba(15,23,42,.06);padding:16px}
+.mf-panel--urgent .mf-panel__vis{background:rgba(22,4,8,.42);border:1px solid rgba(254,205,211,.22);padding:14px 16px}
+.mf-ui-win{background:#fff;border:1px solid rgba(15,23,42,.08);border-radius:11px;padding:11px 13px;box-shadow:0 8px 20px rgba(10,22,56,.06)}
+.mf-ui-bar{display:flex;align-items:center;gap:5px;padding-bottom:9px;margin-bottom:10px;border-bottom:1px solid #f1f5f9}
+.mf-ui-bar i{width:7px;height:7px;border-radius:999px;background:#cbd5e1;display:inline-block}
+.mf-ui-bar span{margin-left:auto;font-size:11px;font-weight:700;color:var(--p-accent,#005ce6);background:var(--p-tint,#eef4ff);padding:2px 9px;border-radius:999px}
+.mf-ui-ecom{display:grid;grid-template-columns:1.15fr .85fr;gap:10px;align-items:stretch}
+.mf-ui-card{border-radius:9px;background:#f8fafc;border:1px solid #e2e8f0;padding:10px 11px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.mf-ui-card strong{font-size:12px;color:#0a1638;font-weight:700}
+.mf-ui-bars{display:flex;flex-direction:column;gap:5px}
+.mf-ui-bars span{height:6px;border-radius:999px;background:#dbeafe;display:block}
+.mf-ui-shield{border-radius:9px;background:linear-gradient(135deg,#eff6ff 0%,#dbeafe 100%);border:1px solid #bfdbfe;padding:10px;display:flex;align-items:center;gap:9px;color:#005ce6;font-size:12px;font-weight:700}
+.mf-ui-rows{display:flex;flex-direction:column;gap:7px}
+.mf-ui-row{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:8px;background:#f8fafc;border:1px solid #e2e8f0;font-size:12px;color:#334155;font-weight:600}
+.mf-ui-row b{margin-left:auto;font-size:11px;padding:2px 8px;border-radius:999px;background:#e0f2fe;color:#0369a1;font-weight:700}
+.mf-ui-mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mf-ui-mod{padding:9px 8px;border-radius:9px;background:#f8fafc;border:1px solid #e2e8f0;text-align:center}
+.mf-ui-mod strong{display:block;font-size:12px;color:#0a1638;margin-bottom:2px}
+.mf-ui-mod span{font-size:11px;color:#059669;font-weight:700}
+.mf-ui-mod.is-warn{background:#fff7ed;border-color:#fdba74}
+.mf-ui-mod.is-warn strong{color:#9a3412}
+.mf-ui-mod.is-warn span{color:#dc2626}
+.mf-ui-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mf-ui-step{padding:9px 8px;border-radius:9px;background:#f8fafc;border:1px solid #e2e8f0;text-align:center;font-size:11.5px;font-weight:700;color:#334155}
+.mf-ui-step.is-hl{background:#ecfdf5;border-color:#6ee7b7;color:#047857}
+.mf-ui-urg-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;font-size:12px;font-weight:700;color:#fecdd3}
+.mf-ui-urg-head b{padding:2px 8px;border-radius:999px;background:rgba(239,68,68,.26);border:1px solid rgba(252,165,165,.38);color:#fff;font-size:11px}
+.mf-ui-urg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mf-ui-urg-item{padding:9px 10px;border-radius:9px;background:rgba(255,255,255,.08);border:1px solid rgba(254,205,211,.18);display:flex;flex-direction:column;gap:4px}
+.mf-ui-urg-item small{font-size:10.5px;font-weight:700;color:#fda4af;letter-spacing:.03em;text-transform:uppercase}
+.mf-ui-urg-item span{font-size:12px;font-weight:700;color:#fff;line-height:1.3}
+.mf-panel__body h3{margin:0 0 7px!important;font-size:21px!important;font-weight:700!important;line-height:1.3;color:#0a1638!important}
+.mf-panel--urgent .mf-panel__body h3{color:#fff!important}
+.mf-panel__body p{margin:0!important;font-size:14.5px;line-height:1.62;color:#334155}
+.mf-panel--urgent .mf-panel__body p{color:#ffe4e6!important}
+.mf-panel__ucta{margin-top:13px;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:9px 18px;border-radius:10px;background:#fff;color:#88131b!important;font-size:13.5px;font-weight:700;text-decoration:none!important;align-self:flex-start;box-shadow:0 8px 20px rgba(0,0,0,.18);transition:transform .2s ease,box-shadow .2s ease}
+.mf-panel__ucta:hover{transform:translateY(-1px);box-shadow:0 12px 26px rgba(0,0,0,.26)}
+/* 7. 5-STEP SEMICIRCULAR PROCESS ARCH (1-VIEWPORT FIT) */
+.mp-v2-process{scroll-margin-top:var(--mf-header-h);min-height:calc(100svh - var(--mf-header-h));display:flex;flex-direction:column;justify-content:center;background:radial-gradient(900px 420px at 50% 85%,rgba(0,104,255,.14),transparent 70%),linear-gradient(180deg,#051530 0%,#081e42 100%)!important;color:#f8fafc;padding:28px 24px 24px!important}
+.mp-v2.outputs{scroll-margin-top:var(--mf-header-h);min-height:calc(100svh - var(--mf-header-h));display:flex;flex-direction:column;justify-content:center;padding:32px 0!important}
+/* 7B. 07 DELIVERABLES — VERTICAL CINEMA REEL TRANSITION (OLD SINKS DOWN, NEW DROPS FROM TOP) */
+@keyframes mfReelInDown{0%{opacity:0;transform:translate3d(0,-104%,0) scale(.97)}100%{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+@keyframes mfReelOutDown{0%{opacity:1;transform:translate3d(0,0,0) scale(1);filter:brightness(1)}100%{opacity:0;transform:translate3d(0,104%,0) scale(.94);filter:brightness(.62)}}
+.mp-v2.outputs .tab-panels{position:relative;display:grid!important;overflow:hidden!important;border-radius:20px;background:#041026;box-shadow:0 20px 48px rgba(6,24,56,.16)}
+.mp-v2.outputs .tab-panels>.panel{grid-area:1/1;display:flex!important;flex-direction:column;justify-content:center;padding:32px 34px!important;border-radius:20px;background:linear-gradient(155deg,#061838 0%,#0a2552 100%);color:#fff;visibility:hidden;opacity:0;pointer-events:none;z-index:0;will-change:transform,opacity}
+.mp-v2.outputs .tab-panels>.panel.active{visibility:visible;opacity:1;pointer-events:auto;z-index:2}
+.mp-v2.outputs .tab-panels>.panel.is-entering{visibility:visible;opacity:1;z-index:2;animation:mfReelInDown .52s cubic-bezier(.22,1,.36,1) forwards}
+.mp-v2.outputs .tab-panels>.panel.is-leaving{visibility:visible;pointer-events:none;z-index:1;animation:mfReelOutDown .52s cubic-bezier(.22,1,.36,1) forwards}
+.mp-v2.outputs .tab-panels .row,.mp-v2.outputs .tab-panels .col,.mp-v2.outputs .tab-panels .col-inner{margin-bottom:0!important;padding-bottom:0!important}
+.mp-v2.outputs .tab-panels .img{width:auto!important;max-width:100%!important;margin:0 auto!important}
+.mp-v2.outputs .tab-panels .img-inner{display:flex;align-items:center;justify-content:center;border-radius:12px;overflow:hidden}
+.mp-v2.outputs .tab-panels img{width:auto!important;max-width:100%!important;height:auto!important;max-height:230px!important;object-fit:contain!important;display:block;margin:0 auto;border-radius:10px;box-shadow:0 10px 26px rgba(2,10,26,.28)}
+.mp-v2.outputs .nav-vertical li a{transition:background-color .22s ease,border-color .22s ease,color .2s ease,transform .22s cubic-bezier(.22,1,.36,1),box-shadow .24s ease!important}
+.mp-v2.outputs .nav-vertical li:not(.active) a:hover{transform:translateX(4px);border-color:#93c5fd!important;color:#005ce6!important}
+.mp-v2.outputs .tab-panels .output-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 10px;font-size:12px;font-weight:700;color:#7dd3fc;margin-bottom:12px}
+.mf-out-mbar{display:none;flex-direction:column;gap:10px;margin-bottom:4px}
+.mf-out-mselect-wrap{display:flex;flex-direction:column;gap:5px}
+.mf-out-mlabel{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#005ce6}
+.mf-out-mfield{position:relative;display:flex;align-items:center}
+.mf-out-mselect{width:100%;min-height:46px;padding:10px 42px 10px 14px;border-radius:12px;border:1.5px solid #0a1638;background:#fff;color:#0a1638;font-family:var(--mf-font);font-size:15px;font-weight:700;line-height:1.35;appearance:none;-webkit-appearance:none;box-shadow:0 6px 18px rgba(6,24,56,.08);cursor:pointer;text-overflow:ellipsis}
+.mf-out-mselect:focus{outline:none;border-color:#005ce6;box-shadow:0 0 0 3px rgba(0,92,230,.15)}
+.mf-out-mchev{position:absolute;right:14px;top:50%;transform:translateY(-50%);pointer-events:none;color:#0a1638}
+.mf-out-mctrl{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.mf-out-mbtn{flex:1;min-height:38px;padding:0 12px;border-radius:10px;border:1px solid #cbd5e1;background:#f8fafc;color:#0a1638;font-family:var(--mf-font);font-size:13px;font-weight:700;cursor:pointer;transition:background-color .18s ease,border-color .18s ease,color .18s ease}
+.mf-out-mbtn:active,.mf-out-mbtn:hover{background:#eef4ff;border-color:#93c5fd;color:#005ce6}
+.mf-out-mcount{min-width:66px;text-align:center;font-size:12.5px;font-weight:800;letter-spacing:.05em;color:#005ce6;background:#eef4ff;border:1px solid #dbeafe;padding:6px 10px;border-radius:999px}
+.mf-pp-head{text-align:center;max-width:740px;margin:0 auto 18px}
+.mf-pp-badge{display:inline-flex;align-items:center;gap:7px;padding:4px 12px;border-radius:999px;background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.25);color:#bae6fd;font-size:11px;font-weight:700;letter-spacing:.07em;margin-bottom:8px}
+.mf-pp-head h2{margin:0 0 6px!important;font-size:clamp(24px,2.5vw,34px)!important;font-weight:700!important;color:#fff!important}
+.mf-pp-head p{margin:0!important;font-size:14px;color:#cbd5e1}
+.mf-arch-stage{position:relative;max-width:1180px;height:432px;margin:0 auto}
+.mf-arch-svg-wrap{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:clamp(460px,46vw,556px)}
+.mf-arch-svg{width:100%;height:auto;display:block;overflow:visible}
+.mf-arc-prog{transition:stroke-dashoffset .76s cubic-bezier(.22,1,.36,1)}
+.mf-dome-core{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);width:220px;text-align:center}
+.mf-dome-kicker{display:block;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7dd3fc;margin-bottom:4px}
+.mf-dome-status{font-size:12.5px;font-weight:600;color:#fff;min-height:34px;margin-bottom:6px}
+.mf-dome-dots{display:inline-flex;gap:8px}
+.mf-dome-dot{width:9px;height:9px;border-radius:999px;border:none;background:rgba(148,163,184,.35);cursor:pointer;padding:0;transition:width .22s ease,background-color .2s ease}
+.mf-dome-dot.is-active{width:22px;background:#38bdf8}
+.mf-dome-dot.is-final.is-active{background:#10b981}
+.mf-callout{position:absolute;background:rgba(11,31,66,.54);border:1px solid rgba(148,163,184,.2);border-radius:13px;padding:12px 15px;color:#f8fafc;cursor:pointer;opacity:.78;transition:all .24s ease;text-align:left}
+.mf-callout.is-active{opacity:1;background:rgba(13,42,92,.9);border-color:#38bdf8;box-shadow:0 14px 34px rgba(0,104,255,.22)}
+.mf-callout.is-final.is-active{border-color:#10b981;background:rgba(6,78,59,.48)}
+.mf-callout small{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7dd3fc;margin-bottom:4px}
+.mf-callout.is-final small{color:#6ee7b7}
+.mf-callout h3{margin:0 0 4px!important;font-size:14.5px!important;font-weight:700!important;color:#fff!important;line-height:1.3}
+.mf-callout p{margin:0!important;font-size:12.5px;line-height:1.48;color:#cbd5e1}
+.mf-c-3{top:0;left:50%;transform:translateX(-50%);width:390px;text-align:center}
+.mf-c-2{top:102px;left:0;width:clamp(240px,24vw,305px);text-align:right}
+.mf-c-1{bottom:6px;left:0;width:clamp(235px,23vw,290px);text-align:right}
+.mf-c-4{top:102px;right:0;width:clamp(240px,24vw,305px);text-align:left}
+.mf-c-5{bottom:6px;right:0;width:clamp(235px,23vw,290px);text-align:left}
+/* 8. FORM REGISTRATION — STYLE 3 INLINE VERIFIED CHIP + FLOATING POPOVER (0PX SHIFT) */
+.mp-v2-signup{scroll-margin-top:var(--mf-header-h);min-height:calc(100svh - var(--mf-header-h));display:flex;align-items:center;background:#f6f8fb!important;padding:20px 24px 24px!important}
+.mf-signup-card{max-width:1120px;width:100%;margin:0 auto;border-radius:22px;background:#fff;border:1px solid #dce5f2;box-shadow:0 20px 50px rgba(10,22,56,.09);overflow:visible}
+.mf-signup-head{padding:20px 34px 18px;border-radius:22px 22px 0 0;background:linear-gradient(135deg,#061838 0%,#0b2654 100%);color:#fff;display:flex;flex-direction:column;align-items:stretch;gap:14px}
+.mf-signup-brand{display:flex;align-items:center;gap:16px}
+.mf-signup-quota{width:100%;padding:10px 16px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);font-size:13px}
+.mf-signup-quota-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:7px;color:#cbd5e1}
+.mf-signup-quota-track{width:100%;height:8px;border-radius:999px;background:rgba(255,255,255,.18);overflow:hidden}
+.mf-signup-quota-track>span{display:block;width:6.8%;height:100%;border-radius:999px;background:linear-gradient(90deg,#38bdf8,#facc15)}
+.mf-signup-vlogo{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;padding:7px 13px;border-radius:11px;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.22)}
+.mf-signup-vlogo img{height:32px;width:auto;display:block;object-fit:contain}
+.mf-signup-head .mf-alert-eyebrow{margin-bottom:5px!important;font-size:11.5px!important}
+.mf-signup-head h2{margin:0!important;font-size:clamp(21px,2.2vw,27px)!important;color:#fff!important;font-weight:700!important;line-height:1.24}
+.mf-signup-body{padding:24px 34px 26px}
+.mf-signup-body .wpcf7-form input[type=text],.mf-signup-body .wpcf7-form input[type=url],.mf-signup-body .wpcf7-form input[type=tel],.mf-signup-body .wpcf7-form input[type=email],.mf-signup-body .wpcf7-form select{min-height:44px!important;height:44px!important;padding:8px 14px!important;font-size:14.5px!important;border-radius:11px!important;margin-top:6px!important;margin-bottom:0!important}
+.mf-signup-body .wpcf7-submit:disabled,.mf-signup-body .cf7-submit:disabled{opacity:.68!important;background:#64748b!important;box-shadow:none!important;cursor:not-allowed!important;transform:none!important}
+.mf-tax-field-host{position:relative}
+.mf-tax-chip-anchor{position:absolute;top:-2px;right:0;z-index:40;display:inline-flex;align-items:center}
+.mf-tax-chip{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;font-size:11.5px;font-weight:700;line-height:1.25;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:background-color .16s ease,box-shadow .16s ease}
+.mf-tax-chip--ok{background:#ecfdf5;border-color:#86efac;color:#047857}
+.mf-tax-chip--ok:hover{background:#d1fae5;box-shadow:0 4px 12px rgba(4,120,87,.16)}
+.mf-tax-chip--load{background:#eff6ff;border-color:#bfdbfe;color:#1d4ed8;cursor:default}
+.mf-tax-chip--warn{background:#fffbeb;border-color:#fde68a;color:#92400e}
+.mf-tax-popover{position:absolute;right:0;bottom:calc(100% + 8px);width:min(380px,86vw);padding:14px 16px;border-radius:14px;background:#ecfdf5;border:1.5px solid #86efac;box-shadow:0 18px 38px rgba(6,78,59,.18);display:flex;align-items:flex-start;gap:11px;opacity:0;visibility:hidden;transform:translateY(4px);pointer-events:none;transition:opacity .18s ease,transform .18s ease,visibility .18s ease;z-index:60;text-align:left}
+.mf-tax-popover--warn{background:#fffbeb;border-color:#fde68a;color:#92400e;font-size:12.5px;line-height:1.5;box-shadow:0 14px 30px rgba(146,64,14,.14)}
+.mf-tax-chip-anchor:hover .mf-tax-popover,.mf-tax-chip-anchor.is-open .mf-tax-popover{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+.mf-vietqr-box__name{font-size:14.5px;font-weight:800;color:#064e3b;line-height:1.35}
+.mf-vietqr-box__addr{font-size:13px;color:#065f46;margin-top:3px;line-height:1.45}
+.mf-vietqr-box__status{font-size:13px;font-weight:700;color:#047857;margin-top:3px}
+.mf-field-err{margin:5px 0 0!important;font-size:12.5px;font-weight:600;color:#b91c1c;line-height:1.4}
+.mf-input-invalid{border-color:#dc2626!important;background:#fffafa!important}
+.mf-input-verified{border-color:#6ee7b7!important}
+.mf-select-pulse{border-color:#005ce6!important;box-shadow:0 0 0 4px rgba(0,92,230,.18)!important}
+/* 8B. FAQ ACCORDION — SMOOTH HOVER, OPEN & CLOSE (0PX LAYOUT SHIFT) */
+.mp-v2.faq{scroll-margin-top:var(--mf-header-h)}
+.mp-v2.faq .accordion{max-width:880px;margin:0 auto;display:flex;flex-direction:column;gap:12px;overflow-anchor:none}
+.mp-v2.faq .accordion-item{position:relative;border:1px solid #e2e8f0!important;border-radius:14px!important;background:#fafcff;overflow:hidden;transition:border-color .24s ease,background-color .24s ease,box-shadow .28s cubic-bezier(.22,1,.36,1)}
+.mp-v2.faq .accordion-item::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:3.5px;border-radius:0 4px 4px 0;background:linear-gradient(180deg,#005ce6 0%,#38bdf8 100%);transform:scaleY(0);opacity:0;transition:transform .3s cubic-bezier(.22,1,.36,1),opacity .24s ease}
+.mp-v2.faq .accordion-item:hover{background:#fff;border-color:#93c5fd!important;box-shadow:0 10px 26px rgba(10,22,56,.07)}
+.mp-v2.faq .accordion-item.is-open,.mp-v2.faq .accordion-item:has(.accordion-title.active){background:#fff;border-color:#3b82f6!important;box-shadow:0 14px 32px rgba(0,92,230,.10)}
+.mp-v2.faq .accordion-item.is-open::before,.mp-v2.faq .accordion-item:has(.accordion-title.active)::before{transform:scaleY(1);opacity:1}
+.mp-v2.faq .accordion-title{display:flex!important;align-items:center;justify-content:space-between;gap:16px;padding:17px 22px!important;border:none!important;font-size:15.5px!important;font-weight:700!important;color:#0a1638!important;background:transparent!important;transition:color .2s ease}
+.mp-v2.faq .accordion-item:hover .accordion-title{color:#005ce6!important}
+.mp-v2.faq .accordion-title .toggle{order:2;position:static!important;width:30px;height:30px;border-radius:999px;background:#eef4ff;border:1px solid #dbeafe;color:#005ce6;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:transform .34s cubic-bezier(.22,1,.36,1),background-color .22s ease,border-color .22s ease,color .22s ease}
+.mp-v2.faq .accordion-item:hover .accordion-title .toggle{background:#dbeafe;border-color:#93c5fd;transform:scale(1.06)}
+.mp-v2.faq .accordion-title.active .toggle{background:#0a1638;border-color:#0a1638;color:#fff;transform:rotate(180deg)}
+.mp-v2.faq .accordion-item:hover .accordion-title.active .toggle{transform:rotate(180deg) scale(1.06)}
+.mp-v2.faq .accordion-inner{padding:0 22px 18px!important;font-size:14.5px;line-height:1.68;color:#334155}
+/* 8C. NEWS CARDS — HOVER ELEVATION & GLASS SHEEN SWEEP */
+.mp-v2.blog-news{scroll-margin-top:var(--mf-header-h)}
+.mp-v2.blog-news .pentest-news-posts .box{position:relative;border-radius:16px!important;overflow:hidden;background:#fff;border:1px solid #e2e8f0;transition:transform .38s cubic-bezier(.22,1,.36,1),box-shadow .38s cubic-bezier(.22,1,.36,1),border-color .28s ease}
+.mp-v2.blog-news .pentest-news-posts .box::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,0) 0%,rgba(255,255,255,0) 36%,rgba(255,255,255,.32) 48%,rgba(186,230,253,.20) 54%,rgba(255,255,255,0) 68%);transform:translateX(-140%) skewX(-18deg);pointer-events:none;z-index:4}
+.mp-v2.blog-news .pentest-news-posts .box:hover{transform:translateY(-6px);border-color:#93c5fd;box-shadow:0 20px 44px rgba(10,22,56,.12),0 4px 12px rgba(0,92,230,.08)}
+.mp-v2.blog-news .pentest-news-posts .box:hover::after{transform:translateX(160%) skewX(-18deg);transition:transform .78s cubic-bezier(.22,1,.36,1)}
+.mp-v2.blog-news .pentest-news-posts .box-image{position:relative;overflow:hidden}
+.mp-v2.blog-news .pentest-news-posts .box-image::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,0) 0%,rgba(255,255,255,0) 30%,rgba(255,255,255,.46) 47%,rgba(224,242,254,.24) 55%,rgba(255,255,255,0) 70%);transform:translateX(-150%) skewX(-20deg);pointer-events:none;z-index:3}
+.mp-v2.blog-news .pentest-news-posts .box:hover .box-image::before{transform:translateX(170%) skewX(-20deg);transition:transform .72s cubic-bezier(.22,1,.36,1)}
+.mp-v2.blog-news .pentest-news-posts .box-image img{transition:transform .6s cubic-bezier(.22,1,.36,1)!important}
+.mp-v2.blog-news .pentest-news-posts .box:hover .box-image img{transform:scale(1.06)!important}
+.mp-v2.blog-news .pentest-news-posts .post-title{transition:color .22s ease}
+.mp-v2.blog-news .pentest-news-posts .box:hover .post-title{color:#005ce6!important}
+.mp-v2.blog-news .blog-heading .button{position:relative;overflow:hidden;transition:border-color .22s ease,color .22s ease,box-shadow .26s ease,transform .22s ease}
+.mp-v2.blog-news .blog-heading .button:hover{border-color:#93c5fd!important;color:#005ce6!important;transform:translateY(-1px);box-shadow:0 8px 20px rgba(0,92,230,.12)}
+/* 9. FINAL CTA + CORPORATE FOOTER */
+.mp-v2-footer{background:#051530!important;color:#cbd5e1;padding:52px 24px 28px!important}
+.mf-final-card{padding:32px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(148,163,184,.2);display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:36px}
+.mf-final-card h2{margin:6px 0 8px!important;font-size:clamp(20px,2.2vw,28px)!important;color:#fff!important}
+.mf-final-card p{margin:0!important;font-size:14.5px;color:#cbd5e1}
+.mf-footer-corp{display:grid;grid-template-columns:1.15fr 1.05fr 1.25fr auto;gap:28px;align-items:start;padding:26px 0 24px;border-top:1px solid rgba(148,163,184,.18);border-bottom:1px solid rgba(148,163,184,.16);font-size:13.5px;line-height:1.62;color:#e2e8f0}
+.mf-fc-list{display:flex;flex-direction:column;gap:10px}
+.mf-fc-item{display:flex;align-items:flex-start;gap:10px}
+.mf-fc-item svg{flex-shrink:0;margin-top:3px;color:#94a3b8}
+.mf-fc-item strong{display:block;color:#fff;font-weight:700}
+.mf-fc-head{display:flex;align-items:center;gap:9px;margin-bottom:8px;font-size:13.5px;font-weight:700;letter-spacing:.03em;color:#fff;text-transform:uppercase}
+.mf-fc-head svg{color:#94a3b8;flex-shrink:0}
+.mf-fc-call{margin:0 0 8px!important;color:#cbd5e1}
+.mf-fc-call:last-child{margin-bottom:0!important}
+.mf-fc-call a{color:#38bdf8!important;font-weight:700;text-decoration:none}
+.mf-fc-call a:hover{text-decoration:underline;color:#7dd3fc!important}
+.mf-fc-legal{margin:0 0 14px!important;color:#cbd5e1}
+.mf-bca-badge{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border-radius:6px;background:linear-gradient(135deg,#f8ebc0 0%,#eed892 100%);border:1px solid rgba(255,255,255,.35);text-decoration:none!important;box-shadow:0 4px 14px rgba(0,0,0,.22);transition:transform .2s ease,box-shadow .2s ease}
+.mf-bca-badge:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.mf-bca-txt{display:flex;flex-direction:column;line-height:1.15}
+.mf-bca-txt small{font-size:8.5px;font-weight:700;color:#1e293b;letter-spacing:.03em}
+.mf-bca-txt strong{font-size:14px;font-weight:800;color:#b91c1c;letter-spacing:.02em}
+.mf-bct-badge{display:inline-flex;align-items:center;text-decoration:none!important;transition:transform .2s ease,opacity .2s ease}
+.mf-bct-badge:hover{transform:translateY(-1px);opacity:.94}
+.mf-footer-bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding-top:16px;font-size:12.5px;color:#94a3b8}
+.mf-footer-links{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.mf-footer-links a{color:#cbd5e1!important;text-decoration:none}
+.mf-footer-links a:hover{color:#fff!important;text-decoration:underline}
+/* 10. FLOATING CONTACT DOCK (ZALO + HOTLINE ABOVE RECAPTCHA BADGE) */
+.mf-float-dock{position:fixed;right:14px;bottom:88px;z-index:990;display:flex;flex-direction:column;align-items:center;gap:18px}
+.mf-fab{position:relative;width:56px;height:56px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none!important}
+.mf-fab::before{content:'';position:absolute;inset:0;border-radius:999px;animation:mfFabPulse 2.2s ease-out infinite}
+.mf-fab__core{position:relative;z-index:2;width:42px;height:42px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.24);transition:transform .22s cubic-bezier(.22,1,.36,1)}
+.mf-fab:hover .mf-fab__core{transform:scale(1.08)}
+.mf-fab--zalo{background:rgba(25,130,232,.38)}
+.mf-fab--zalo::before{background:rgba(0,136,255,.34)}
+.mf-fab--zalo .mf-fab__core{background:#0088ff}
+.mf-fab--phone{background:rgba(210,20,20,.38)}
+.mf-fab--phone::before{background:rgba(221,0,0,.34)}
+.mf-fab--phone .mf-fab__core{background:#dd0000}
+.mf-fab--phone svg{animation:mfPhoneRing 2.4s ease-in-out infinite}
+.mf-fab__tip{position:absolute;right:66px;top:50%;transform:translateY(-50%) translateX(6px);padding:7px 13px;border-radius:9px;background:#0a1638;color:#fff;font-family:var(--mf-font);font-size:12.5px;font-weight:700;white-space:nowrap;box-shadow:0 10px 24px rgba(5,21,48,.24);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s ease,transform .2s ease,visibility .2s ease}
+.mf-fab:hover .mf-fab__tip{opacity:1;visibility:visible;transform:translateY(-50%) translateX(0)}
+@keyframes mfFabPulse{0%{transform:scale(.92);opacity:.75}75%,100%{transform:scale(1.36);opacity:0}}
+@keyframes mfPhoneRing{0%,60%,100%{transform:rotate(0)}66%{transform:rotate(-16deg)}72%{transform:rotate(16deg)}78%{transform:rotate(-12deg)}84%{transform:rotate(10deg)}90%{transform:rotate(0)}}
+@media(max-width:1160px){.mf-sh-container{padding:0 18px;gap:12px}.mf-sh-link{padding:0 9px;font-size:13px}.mf-sh-cta{padding:0 15px;font-size:13px}}
+@media(max-width:1023px){.mp-v2-hero,.mp-v2-plans,.mp-v2-segments,.mp-v2-process,.mp-v2.outputs,.mp-v2-signup{min-height:auto!important;display:block!important}.mp-v2-hero{padding:44px 20px 36px!important}.mf-shield-bg{width:360px;height:360px;top:36%;opacity:.82}.mf-trust-strip,.mf-risk-grid,.mf-footer-corp{grid-template-columns:repeat(2,minmax(0,1fr))}.mf-alert-card{grid-template-columns:1fr;padding:26px 24px}.mf-arch-stage{height:auto;display:flex;flex-direction:column;gap:12px}.mf-arch-svg-wrap{display:none}.mf-callout{position:static;width:100%!important;transform:none!important;text-align:left!important;opacity:1}.mf-signup-head{padding:20px 24px}.mf-signup-body{padding:22px 24px 24px}}
+@media(max-width:960px){:root{--mf-header-h:66px}.mf-sh-container{height:66px;padding:0 16px;grid-template-columns:1fr auto}.mf-sh-nav{display:none}.mf-sh-burger{display:inline-flex}.mf-pl-grid{grid-template-columns:1fr;gap:18px}.mf-deck{flex-direction:column;height:auto}.mf-panel,.mf-panel.is-active{flex:none;width:100%}.mf-panel__rail{flex-direction:row;align-items:center;gap:14px;padding:12px 20px 18px}.mf-panel__rail-mid{flex:none}.mf-panel__rail-ico{width:44px;height:44px;border-radius:12px}.mf-seg-head,.mf-promo-card,.mf-final-card{flex-direction:column;align-items:flex-start}.mf-promo-btn,.mf-seg-consult{width:100%;justify-content:center}.mp-v2.outputs .tab-panels>.panel{padding:24px 22px!important}}
+@media(max-width:900px){.mp-v2.outputs .nav,.mp-v2.outputs .nav-vertical{display:none!important}.mp-v2.outputs .tabbed-content{display:flex!important;flex-direction:column!important;gap:14px}.mf-out-mbar{display:flex!important}}
+@media(max-width:640px){.mp-v2-hero{padding:32px 16px 28px!important}.mf-shield-bg{width:280px;height:280px;top:28%;opacity:.72}.mf-pill{font-size:10px;padding:4px 12px 4px 5px;gap:8px}.mf-vhcmc-chip{padding:3px 8px}.mf-vhcmc-chip img{height:24px}.mf-promo-logo{padding:8px 14px}.mf-promo-logo img{height:36px}.mf-signup-brand{flex-direction:column;align-items:flex-start;gap:10px}.mf-signup-vlogo img{height:28px}.mf-h1{font-size:23px!important;line-height:1.25!important}.mf-hero-sub{font-size:14.5px;margin-bottom:20px!important}.mf-proof-row{gap:8px 14px;font-size:12.5px}.mf-trust-strip{margin-top:26px;padding-top:18px;gap:14px}.mf-trust-strip,.mf-risk-grid,.mf-footer-corp,.mf-ui-ecom,.mf-ui-mods,.mf-ui-steps,.mf-ui-urg-grid{grid-template-columns:1fr}.mf-domain-bar{flex-direction:column;align-items:stretch;padding:8px;gap:8px}.mf-domain-bar input{height:42px;padding:0 10px!important;font-size:16px!important}.mf-domain-bar button{width:100%;min-height:44px}.mf-sh-brand{flex-direction:row;align-items:center;gap:7px;min-width:0}.mf-sh-div{display:block;height:14px}.mf-sh-unit{display:block;font-size:11px;font-weight:600;line-height:1.1;color:#f8fafc;white-space:nowrap}.mf-sh-badge{padding:4px 7px;border-radius:6px;flex-shrink:0}.mf-sh-badge img{width:72px}.mf-sh-container{padding:0 12px;gap:8px}.mf-sh-right{gap:6px}.mf-sh-cta{min-height:34px;padding:0 9px;font-size:11px;border-radius:8px}.mf-sh-burger{width:34px;height:34px}.mp-v2-risk,.mp-v2-plans,.mp-v2-segments,.mp-v2-process,.mp-v2-signup{padding:36px 16px!important}.mp-v2-promo{padding:16px 16px 8px!important}.mp-v2.outputs,.mp-v2.faq,.mp-v2.blog-news{padding:36px 0!important}.mf-out-mselect{font-size:16px}.mp-v2.outputs .tab-panels>.panel{padding:20px 18px!important;justify-content:flex-start!important}.mp-v2.outputs .tab-panels .output-top{font-size:11px;line-height:1.4}.mf-alert-card{padding:22px 18px;gap:18px}.mf-stat-box{padding:16px}.mf-risk-card{padding:18px 16px}.mf-risk-callout{padding:14px 15px;align-items:flex-start}.mf-pl-inner{padding:20px 18px 22px;gap:16px}.mf-pl-meta{flex-wrap:wrap;gap:8px}.mf-pl-row{grid-template-columns:1fr;gap:3px;padding:10px 0}.mf-promo-card{padding:24px 20px;gap:18px}.mf-panel__top{padding:16px 18px 0}.mf-panel__body{padding:12px 18px 20px;gap:14px}.mf-panel__body h3{font-size:18.5px!important}.mf-panel__ucta{width:100%;justify-content:center}.mf-signup-head{padding:18px 18px;gap:12px}.mf-signup-body{padding:18px 16px 20px}.mf-signup-body .wpcf7-form input[type=text],.mf-signup-body .wpcf7-form input[type=url],.mf-signup-body .wpcf7-form input[type=tel],.mf-signup-body .wpcf7-form input[type=email],.mf-signup-body .wpcf7-form select{font-size:16px!important}.mf-tax-chip-anchor{position:static;margin-top:6px;display:flex}.mf-tax-popover{left:0;right:0;width:auto;bottom:calc(100% + 6px)}.mp-v2.faq .accordion-title{padding:14px 16px!important;font-size:14.5px!important}.mp-v2.faq .accordion-inner{padding:0 16px 15px!important;font-size:14px}.mp-v2-footer{padding:36px 16px 96px!important}.mf-final-card{padding:24px 18px;margin-bottom:26px}.mf-footer-corp{gap:20px;padding:22px 0 20px}.mf-footer-bottom{flex-direction:column;align-items:flex-start;gap:10px}.mf-float-dock{right:10px;bottom:80px;gap:12px}.mf-fab{width:48px;height:48px}.mf-fab__core{width:36px;height:36px}.mf-fab__tip{display:none}}
+@media(max-width:375px){.mf-sh-container{padding:0 10px;gap:6px}.mf-sh-brand{gap:5px}.mf-sh-badge{padding:3px 6px}.mf-sh-badge img{width:64px}.mf-sh-unit{font-size:10px}.mf-sh-cta{padding:0 8px;font-size:10.5px;min-height:32px}.mf-sh-burger{width:32px;height:32px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+[/ux_html]
+
+<!-- ================= 1. FIXED HEADER ================= -->
+[section label="nav" bg_color="#051530" padding="0px" class="mp-v2 mp-v2-nav"]
+[ux_html]
+<div class="mf-sh-container">
+  <a href="#top" class="mf-sh-brand" aria-label="MobiFone Cyber Security">
+    <span class="mf-sh-badge"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/MobiFone_logo.svg" alt="MobiFone" width="108" height="17" /></span>
+    <span class="mf-sh-div" aria-hidden="true"></span>
+    <span class="mf-sh-unit">Cyber Security</span>
+  </a>
+  <nav class="mf-sh-nav" aria-label="Điều hướng chính">
+    <a class="mf-sh-link" href="#thuc-trang">Rủi ro AI</a>
+    <a class="mf-sh-link" href="#so-sanh">2 Phương án</a>
+    <a class="mf-sh-link" href="#nganh-nghe">Khách hàng</a>
+    <a class="mf-sh-link" href="#quy-trinh">Quy trình</a>
+    <a class="mf-sh-link" href="#dau-ra">07 Đầu ra</a>
+    <a class="mf-sh-link" href="#faq">FAQ</a>
+  </nav>
+  <div class="mf-sh-actions">
+    <a class="mf-sh-cta" href="#dang-ky">Nhận ưu đãi 80%</a>
+    <button type="button" class="mf-sh-burger" id="mfMobileToggle" aria-label="Mở menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="mf-sh-drawer" id="mfMobileDrawer">
+  <a href="#thuc-trang">Rủi ro AI</a>
+  <a href="#so-sanh">2 Phương án</a>
+  <a href="#nganh-nghe">Khách hàng</a>
+  <a href="#quy-trinh">Quy trình</a>
+  <a href="#dau-ra">07 Đầu ra</a>
+  <a href="#faq">FAQ</a>
+</div>
+[/ux_html]
+[/section]
+
+<!-- ================= 2. HERO — OPTION A: SEAMLESS DEEP NAVY + LUMINOUS CENTERED CYBER SHIELD BACKDROP ================= -->
+[section label="hero" bg_color="#051530" padding="0px" class="mp-v2 mp-v2-hero"]
+[ux_html]
+<div id="top"></div>
+<div class="mf-shield-bg" aria-hidden="true">
+  <svg class="mf-shield-svg" viewBox="0 0 480 480" fill="none">
+    <defs>
+      <linearGradient id="mfShOuter" x1="80" y1="30" x2="400" y2="450" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+        <stop offset="55%" stop-color="#0068ff" stop-opacity="0.10"/>
+        <stop offset="100%" stop-color="#051530" stop-opacity="0.02"/>
+      </linearGradient>
+      <linearGradient id="mfShMid" x1="115" y1="68" x2="365" y2="412" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.22"/>
+        <stop offset="55%" stop-color="#005ce6" stop-opacity="0.14"/>
+        <stop offset="100%" stop-color="#051530" stop-opacity="0.04"/>
+      </linearGradient>
+      <linearGradient id="mfShCore" x1="150" y1="108" x2="330" y2="372" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
+        <stop offset="50%" stop-color="#0b2f70" stop-opacity="0.34"/>
+        <stop offset="100%" stop-color="#051530" stop-opacity="0.12"/>
+      </linearGradient>
+      <linearGradient id="mfShBeam" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#bae6fd"/>
+        <stop offset="50%" stop-color="#38bdf8"/>
+        <stop offset="100%" stop-color="#0068ff"/>
+      </linearGradient>
+      <linearGradient id="mfShSheen" x1="0" y1="0" x2="1" y2="0.35">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+        <stop offset="48%" stop-color="#7dd3fc" stop-opacity="0.36"/>
+        <stop offset="58%" stop-color="#ffffff" stop-opacity="0.22"/>
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
+      <clipPath id="mfShCoreClip">
+        <path d="M240 108 L342 150 V242 C342 312 296 364 240 388 C184 364 138 312 138 242 V150 Z"/>
+      </clipPath>
+    </defs>
+    <!-- Concentric defense pulse waves -->
+    <path class="mf-sh-wave" d="M240 32 L408 100 V244 C408 354 334 428 240 464 C146 428 72 354 72 244 V100 Z" stroke="rgba(56,189,248,0.52)" stroke-width="1.5"/>
+    <path class="mf-sh-wave mf-sh-wave--2" d="M240 32 L408 100 V244 C408 354 334 428 240 464 C146 428 72 354 72 244 V100 Z" stroke="rgba(125,211,252,0.40)" stroke-width="1.3"/>
+    <!-- Layer 1: Outer luminous shield + animated circuit perimeter beams -->
+    <path d="M240 44 L396 108 V244 C396 346 326 416 240 450 C154 416 84 346 84 244 V108 Z" fill="url(#mfShOuter)" stroke="rgba(56,189,248,0.46)" stroke-width="1.6"/>
+    <path class="mf-sh-trace" d="M240 44 L396 108 V244 C396 346 326 416 240 450 C154 416 84 346 84 244 V108 Z" stroke="url(#mfShBeam)" stroke-width="3" stroke-linecap="round"/>
+    <path class="mf-sh-trace mf-sh-trace--2" d="M240 44 L396 108 V244 C396 346 326 416 240 450 C154 416 84 346 84 244 V108 Z" stroke="#bae6fd" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Layer 2: Middle armor shield -->
+    <path d="M240 76 L370 129 V243 C370 328 311 390 240 419 C169 390 110 328 110 243 V129 Z" fill="url(#mfShMid)" stroke="rgba(125,211,252,0.52)" stroke-width="1.6"/>
+    <!-- Layer 3: Core floating glass shield + glass sheen sweep -->
+    <g class="mf-sh-core">
+      <path d="M240 108 L342 150 V242 C342 312 296 364 240 388 C184 364 138 312 138 242 V150 Z" fill="url(#mfShCore)" stroke="rgba(186,230,253,0.72)" stroke-width="1.9"/>
+      <g clip-path="url(#mfShCoreClip)">
+        <rect class="mf-sh-sweep" x="100" y="70" width="160" height="350" transform="skewX(-18)" fill="url(#mfShSheen)"/>
+      </g>
+    </g>
+    <!-- Luminous tech vertex nodes -->
+    <circle cx="84" cy="108" r="4" fill="#7dd3fc"/>
+    <circle cx="396" cy="108" r="4" fill="#7dd3fc"/>
+    <circle cx="240" cy="44" r="4.8" fill="#e0f2fe"/>
+    <circle cx="240" cy="450" r="4.2" fill="#38bdf8"/>
+    <circle cx="84" cy="244" r="3" fill="rgba(125,211,252,0.7)"/>
+    <circle cx="396" cy="244" r="3" fill="rgba(125,211,252,0.7)"/>
+  </svg>
+</div>
+<div class="mf-hero-inner">
+  <div class="mf-hero-center">
+    <div class="mf-pill"><span class="mf-vhcmc-chip"><img data-vibrant-logo src="https://giaiphap.mobifone.vn/wp-content/uploads/2026/12/logo_horizontal-1.png" alt="Vibrant Ho Chi Minh City" width="72" height="30" /></span><span class="mf-pill-sep" aria-hidden="true"></span><span>KÍCH CẦU DOANH NGHIỆP · TÀI TRỢ GIẢM 80%</span></div>
+    <h1 class="mf-h1">
+      <span>Kiểm thử xâm nhập <span class="mf-h1-accent">(Pentest)</span></span>
+      <span>Website vững vàng, kinh doanh an toàn</span>
+    </h1>
+    <p class="mf-hero-sub">MobiFone TP.HCM tài trợ <strong class="mf-discount">giảm ngay 80%</strong> chi phí kiểm thử bảo mật có kiểm soát cho <strong>1.000 website</strong> doanh nghiệp, hộ kinh doanh đến hết <strong>28/02/2027</strong>.</p>
+    <form class="mf-domain-bar" id="mfHeroDomainForm">
+      <input type="text" id="mfHeroDomainInput" placeholder="Nhập tên miền website của bạn (VD: congty.vn)" autocomplete="url" />
+      <button type="submit">Kiểm tra nhanh →</button>
+    </form>
+    <ul class="mf-proof-row">
+      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Ký cam kết bảo mật NDA</li>
+      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Báo cáo PoC phân tầng</li>
+      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Chứng nhận &amp; Retest miễn phí</li>
+    </ul>
+  </div>
+  <div class="mf-trust-strip">
+    <div class="mf-trust-item"><span class="mf-trust-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><h3>Thương hiệu công nghệ quốc gia</h3><p>Hạ tầng viễn thông &amp; chuyển đổi số Việt Nam.</p></div></div>
+    <div class="mf-trust-item"><span class="mf-trust-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><h3>Đơn vị trực thuộc Bộ Công An</h3><p>Gắn công nghệ với nhiệm vụ an ninh mạng.</p></div></div>
+    <div class="mf-trust-item"><span class="mf-trust-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></span><div><h3>Chuyên gia ATTT thực chiến</h3><p>Rà quét chuyên sâu &amp; kiểm thử thủ công.</p></div></div>
+    <div class="mf-trust-item"><span class="mf-trust-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><div><h3>Tài trợ kích cầu đến 80%</h3><p>Tối ưu chi phí cho SME &amp; hộ kinh doanh.</p></div></div>
+  </div>
+</div>
+[/ux_html]
+[/section]
+
+<!-- ================= 3. RỦI RO AI (#thuc-trang) ================= -->
+[section label="risk" bg_color="#ffffff" padding="0px" class="mp-v2 mp-v2-risk"]
+[scroll_to title="thuc-trang" link="thuc-trang"]
+[ux_html]
+<div class="mf-wrap" id="thuc-trang">
+  <div class="mf-alert-card">
+    <div>
+      <span class="mf-alert-eyebrow">CẢNH BÁO AN NINH MẠNG THỰC TẾ</span>
+      <h2>Website vẫn truy cập bình thường <span>không đồng nghĩa</span> hệ thống đang an toàn</h2>
+      <p>Tin tặc hiện nay sử dụng bot AI tự động dò quét và xâm nhập hơn 100 doanh nghiệp với chi phí siêu rẻ và thời gian khai thác chỉ <strong>dưới 23 giờ</strong>.</p>
+    </div>
+    <div class="mf-stat-box">
+      <div class="mf-stat-num">&gt;1.200</div>
+      <h3>Website bị tấn công</h3>
+      <p>Ghi nhận qua các chiến dịch bot AI</p>
+    </div>
+  </div>
+  <div class="mf-risk-grid">
+    <article class="mf-risk-card"><div class="mf-risk-top"><span class="mf-risk-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"/></svg></span><span class="mf-risk-badge">RÒ RỈ DỮ LIỆU</span></div><h3>Website bị xâm nhập, dữ liệu khách hàng có thể bị đánh cắp</h3><p>Thông tin khách hàng, đơn hàng hoặc dữ liệu nội bộ có thể bị truy cập trái phép mà doanh nghiệp không phát hiện ngay.</p></article>
+    <article class="mf-risk-card"><div class="mf-risk-top"><span class="mf-risk-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span><span class="mf-risk-badge">GIÁN ĐOẠN KINH DOANH</span></div><h3>Website bị đánh sập, đơn hàng và doanh thu có thể đình trệ</h3><p>Website ngừng hoạt động hoặc bị chèn nội dung độc hại có thể khiến khách hàng không thể truy cập, mua hàng hay gửi yêu cầu.</p></article>
+    <article class="mf-risk-card"><div class="mf-risk-top"><span class="mf-risk-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg></span><span class="mf-risk-badge">LỖ HỔNG ÂM THẦM</span></div><h3>Lỗ hổng chưa vá có thể mở đường cho tin tặc xâm nhập</h3><p>Plugin lỗi thời, mật khẩu yếu hoặc phân quyền chưa chặt có thể trở thành điểm yếu để bot tự động dò tìm.</p></article>
+    <article class="mf-risk-card"><div class="mf-risk-top"><span class="mf-risk-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span><span class="mf-risk-badge">THIỆT HẠI THƯƠNG HIỆU</span></div><h3>Một sự cố bảo mật có thể làm khách hàng mất niềm tin</h3><p>Cảnh báo website không an toàn, dữ liệu bị lộ hoặc nội dung bị thay đổi có thể ảnh hưởng đến uy tín doanh nghiệp và trải nghiệm khách hàng.</p></article>
+  </div>
+  <div class="mf-risk-callout"><i>!</i><p>Website bị hack không chỉ là sự cố kỹ thuật — doanh nghiệp có thể mất dữ liệu, gián đoạn bán hàng và niềm tin của khách hàng.</p></div>
+</div>
+[/ux_html]
+[row h_align="center" class="mf-risk-banner"]
+[col span="12"]
+[ux_image id="13034"]
+[/col]
+[/row]
+[/section]
+
+<!-- ================= 4. 2 PHƯƠNG ÁN (#so-sanh) — KIỂU 2 + FLAME BADGE + AUTO SELECT ================= -->
+[section label="compare" bg_color="#f6f8fb" padding="0px" class="mp-v2 mp-v2-plans"]
+[scroll_to title="so-sanh" link="so-sanh"]
+[ux_html]
+<div id="so-sanh">
+  <div class="mf-pl-head">
+    <h2>2 phương án triển khai linh hoạt theo hạ tầng website</h2>
+    <p>Mô phỏng tấn công có kiểm soát để phát hiện lỗ hổng trước khi tin tặc khai thác — cả 2 phương án đều được tài trợ giảm 80% và cấp đầy đủ 07 đầu ra tiêu chuẩn.</p>
+  </div>
+  <div class="mf-pl-grid">
+    <article class="mf-pl-card" data-plan-card="1">
+      <span class="mf-pl-shadow"></span><span class="mf-pl-sheen"></span><span class="mf-pl-topline"></span>
+      <div class="mf-pl-inner">
+        <div>
+          <div class="mf-pl-meta">
+            <span class="mf-pl-code">PHƯƠNG ÁN 01</span>
+            <span class="mf-pl-tag mf-pl-tag--hot"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 2.1c.2 2.4-.7 4.2-2.2 5.7-.9.9-1.8 1.7-2.2 2.9-.3.9-.2 1.9.3 2.7-.8-.3-1.5-1.1-1.7-2.1-.1-.4-.5-.6-.9-.4-1.8 1.2-2.8 3.2-2.8 5.4 0 3.7 3 6.7 6.8 6.7 4.1 0 7.2-3.2 7.2-7.3 0-2.8-1.3-5.2-3.1-7.4-.9-1.1-1.9-2.4-2-4.2 0-.5-.4-.9-.9-.8-.3 0-.5.3-.5.8z"/></svg><span>TỐI ƯU CHI PHÍ NHẤT</span></span>
+          </div>
+          <h3 class="mf-pl-title">Website đã có Site Test (Staging)</h3>
+          <p class="mf-pl-sub">Triển khai kiểm thử bằng công cụ chuyên dụng</p>
+          <dl class="mf-pl-specs">
+            <div class="mf-pl-row"><dt class="mf-pl-dt">Môi trường thực hiện</dt><dd class="mf-pl-dd is-strong">Bản sao thử nghiệm (Staging / Test)</dd></div>
+            <div class="mf-pl-row"><dt class="mf-pl-dt">Phương pháp kiểm thử</dt><dd class="mf-pl-dd">Rà quét tự động chuyên sâu kết hợp phân tích của chuyên gia</dd></div>
+            <div class="mf-pl-row"><dt class="mf-pl-dt">Mức độ tối ưu chi phí</dt><dd class="mf-pl-dd is-best">Tiết kiệm tối đa (Giảm 80%)</dd></div>
+            <div class="mf-pl-row"><dt class="mf-pl-dt">Cam kết an toàn vận hành</dt><dd class="mf-pl-dd is-safe">Tách biệt hoàn toàn với web thật</dd></div>
+          </dl>
+        </div>
+        <a href="#dang-ky" class="mf-pl-cta" data-select-plan="Phương án 01: Đã có Site Test (Staging)">Đăng ký Phương án 01 →</a>
+      </div>
+    </article>
+    <article class="mf-pl-card" data-plan-card="2">
+      <span class="mf-pl-shadow"></span><span class="mf-pl-sheen"></span><span class="mf-pl-topline"></span>
+      <div class="mf-pl-inner">
+        <div>
+          <div class="mf-pl-meta">
+            <span class="mf-pl-code">PHƯƠNG ÁN 02</span>
+            <span class="mf-pl-tag">KIỂM THỬ TRỰC TIẾP</span>
+          </div>
+          <h3 class="mf-pl-title">Website chưa có Site Test (Web thật)</h3>
+          <p class="mf-pl-sub">Chuyên gia MobiFone thực hiện Pentest thủ công</p>
+          <dl class="mf-pl-specs">
+            <div class="mf-pl-row"><dt class="mf-pl-dt">Môi trường thực hiện</dt><dd class="mf-pl-dd is-strong">Website đang chạy chính thức (Production)</dd></div>
+            <div class="mf-pl-row"><dt class="mf-pl-dt">Phương pháp kiểm thử</dt><dd class="mf-pl-dd">Chuyên gia kiểm thử thủ công có kiểm soát từng luồng nghiệp vụ</dd></div>
+            <div class="mf-pl-row"><dt class="mf-pl-dt">Mức độ tối ưu chi phí</dt><dd class="mf-pl-dd is-strong">Ưu đãi kích cầu giảm 80%</dd></div>
+            <div class="mf-pl-row"><dt class="mf-pl-dt">Cam kết an toàn vận hành</dt><dd class="mf-pl-dd is-safe">Chạy khung giờ thấp điểm, không ảnh hưởng dữ liệu</dd></div>
+          </dl>
+        </div>
+        <a href="#dang-ky" class="mf-pl-cta" data-select-plan="Phương án 02: Chưa có Site Test (Web thật)">Đăng ký Phương án 02 →</a>
+      </div>
+    </article>
+  </div>
+</div>
+[/ux_html]
+[/section]
+
+<!-- ================= 5. MID-PAGE PROMO BANNER ================= -->
+[section label="mid-promo" bg_color="#ffffff" padding="0px" class="mp-v2 mp-v2-promo"]
+[ux_html]
+<div class="mf-promo-card">
+  <div class="mf-promo-copy">
+    <span class="mf-alert-eyebrow">VIBRANT HCMC · ƯU ĐÃI CÓ THỜI HẠN</span>
+    <h2>Giảm ngay 80% chi phí kiểm thử bảo mật website</h2>
+    <p>Chương trình tài trợ dành cho tối đa 1.000 website doanh nghiệp và hộ kinh doanh, nhận đăng ký đến hết ngày 28/02/2027.</p>
+  </div>
+  <div class="mf-promo-logo"><img data-vibrant-logo src="https://giaiphap.mobifone.vn/wp-content/uploads/2026/12/logo_horizontal-1.png" alt="Vibrant Ho Chi Minh City" width="105" height="44" /></div>
+  <a href="#dang-ky" class="mf-promo-btn">Đăng ký giữ suất ưu đãi →</a>
+</div>
+[/ux_html]
+[/section]
+
+<!-- ================= 6. PHÂN NHÓM KHÁCH HÀNG (#nganh-nghe) — 5 CỬA SỔ MỞ RỘNG ================= -->
+[section label="industry" bg_color="#ffffff" padding="0px" class="mp-v2 mp-v2-segments"]
+[scroll_to title="nganh-nghe" link="nganh-nghe"]
+[ux_html]
+<div class="mf-wrap" id="nganh-nghe">
+  <div class="mf-seg-head">
+    <div>
+      <p class="mf-seg-eyebrow">PHÂN NHÓM KHÁCH HÀNG</p>
+      <h2>Doanh nghiệp nào cần thực hiện Pentest?</h2>
+    </div>
+    <a href="#dang-ky" class="mf-seg-consult" data-select-plan="Chưa rõ, cần tư vấn">Không chắc website có cần kiểm thử? Đặt lịch tư vấn →</a>
+  </div>
+  <div class="mf-deck" id="mfSegDeck">
+    <article class="mf-panel" style="--p-accent:#005ce6;--p-tint:#eef4ff" data-seg="0">
+      <div class="mf-panel__top"><span class="mf-panel__num">01</span><span class="mf-panel__dot"></span><span class="mf-panel__tag">Giao dịch &amp; Thanh toán</span></div>
+      <div class="mf-panel__rail">
+        <div class="mf-panel__rail-mid"><span class="mf-panel__rail-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span></div>
+        <div class="mf-panel__rail-foot"><span class="mf-panel__rail-txt">TMĐT &amp; Bán lẻ</span><span class="mf-panel__rail-sub">Giỏ hàng · Thanh toán</span></div>
+      </div>
+      <div class="mf-panel__body">
+        <div class="mf-panel__vis">
+          <div class="mf-ui-win">
+            <div class="mf-ui-bar"><i></i><i></i><i></i></div>
+            <div class="mf-ui-ecom">
+              <div class="mf-ui-card"><strong>Luồng giỏ hàng &amp; tài khoản</strong><div class="mf-ui-bars"><span style="width:82%"></span><span style="width:54%"></span></div></div>
+              <div class="mf-ui-shield"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Bảo vệ giao dịch</span></div>
+            </div>
+          </div>
+        </div>
+        <div><h3>01. Thương mại điện tử &amp; bán lẻ</h3><p>Website có tính năng giỏ hàng, thanh toán trực tuyến, tài khoản thành viên hoặc chạy quảng cáo kéo lượng truy cập lớn hàng ngày.</p></div>
+      </div>
+    </article>
+    <article class="mf-panel" style="--p-accent:#0284c7;--p-tint:#ecfeff" data-seg="1">
+      <div class="mf-panel__top"><span class="mf-panel__num">02</span><span class="mf-panel__dot"></span><span class="mf-panel__tag">Dữ liệu khách hàng</span></div>
+      <div class="mf-panel__rail">
+        <div class="mf-panel__rail-mid"><span class="mf-panel__rail-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"/></svg></span></div>
+        <div class="mf-panel__rail-foot"><span class="mf-panel__rail-txt">Thu thập data</span><span class="mf-panel__rail-sub">Form · Data khách</span></div>
+      </div>
+      <div class="mf-panel__body">
+        <div class="mf-panel__vis">
+          <div class="mf-ui-win">
+            <div class="mf-ui-bar"><i></i><i></i><i></i></div>
+            <div class="mf-ui-rows">
+              <div class="mf-ui-row"><span>Biểu mẫu Họ tên · Số điện thoại</span><b>Đã mã hóa</b></div>
+              <div class="mf-ui-row"><span>Dữ liệu Email · Đăng ký tư vấn</span><b>Đã mã hóa</b></div>
+            </div>
+          </div>
+        </div>
+        <div><h3>02. Doanh nghiệp thu thập data</h3><p>Đơn vị Bất động sản, Giáo dục, Y tế, Du lịch, Tài chính có biểu mẫu đăng ký tư vấn, lưu giữ họ tên, SĐT, email và dữ liệu khách hàng.</p></div>
+      </div>
+    </article>
+    <article class="mf-panel" style="--p-accent:#4f46e5;--p-tint:#eef2ff" data-seg="2">
+      <div class="mf-panel__top"><span class="mf-panel__num">03</span><span class="mf-panel__dot"></span><span class="mf-panel__tag">Chống bot AI quét</span></div>
+      <div class="mf-panel__rail">
+        <div class="mf-panel__rail-mid"><span class="mf-panel__rail-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg></span></div>
+        <div class="mf-panel__rail-foot"><span class="mf-panel__rail-txt">SME thuê ngoài web</span><span class="mf-panel__rail-sub">Mã nguồn · Plugin</span></div>
+      </div>
+      <div class="mf-panel__body">
+        <div class="mf-panel__vis">
+          <div class="mf-ui-win">
+            <div class="mf-ui-bar"><i></i><i></i><i></i></div>
+            <div class="mf-ui-mods">
+              <div class="mf-ui-mod"><strong>Core</strong><span>Ổn định</span></div>
+              <div class="mf-ui-mod"><strong>Theme</strong><span>Ổn định</span></div>
+              <div class="mf-ui-mod is-warn"><strong>Plugin cũ</strong><span>Cần rà soát</span></div>
+            </div>
+          </div>
+        </div>
+        <div><h3>03. Doanh nghiệp SME thuê ngoài làm web</h3><p>Không có đội ngũ An toàn thông tin chuyên trách, website sử dụng mã nguồn mở/plugin lâu ngày chưa rà soát – nhóm dễ bị bot AI quét trúng nhất.</p></div>
+      </div>
+    </article>
+    <article class="mf-panel" style="--p-accent:#059669;--p-tint:#ecfdf5" data-seg="3">
+      <div class="mf-panel__top"><span class="mf-panel__num">04</span><span class="mf-panel__dot"></span><span class="mf-panel__tag">Kiểm chứng trước ra mắt</span></div>
+      <div class="mf-panel__rail">
+        <div class="mf-panel__rail-mid"><span class="mf-panel__rail-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg></span></div>
+        <div class="mf-panel__rail-foot"><span class="mf-panel__rail-txt">Mới ra mắt / nâng cấp</span><span class="mf-panel__rail-sub">Giao diện · API mới</span></div>
+      </div>
+      <div class="mf-panel__body">
+        <div class="mf-panel__vis">
+          <div class="mf-ui-win">
+            <div class="mf-ui-bar"><i></i><i></i><i></i></div>
+            <div class="mf-ui-steps">
+              <div class="mf-ui-step">1. Giao diện ✓</div>
+              <div class="mf-ui-step">2. API mới ✓</div>
+              <div class="mf-ui-step is-hl">3. Pentest bảo mật</div>
+            </div>
+          </div>
+        </div>
+        <div><h3>04. Website mới ra mắt hoặc vừa nâng cấp</h3><p>Hệ thống vừa cập nhật giao diện, bổ sung tính năng bán hàng hoặc tích hợp API mới, cần kiểm chứng bảo mật trước khi đẩy mạnh truyền thông.</p></div>
+      </div>
+    </article>
+    <article class="mf-panel mf-panel--urgent is-active" style="--p-accent:#991b1b" data-seg="4">
+      <div class="mf-panel__top"><span class="mf-panel__num">05</span><span class="mf-panel__alert"><i></i><span>Ưu tiên khẩn cấp</span></span></div>
+      <div class="mf-panel__rail">
+        <div class="mf-panel__rail-mid"><span class="mf-panel__rail-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="M12 8v4M12 16h.01"/></svg></span></div>
+        <div class="mf-panel__rail-foot"><span class="mf-panel__rail-txt">Dấu hiệu bất thường</span><span class="mf-panel__rail-sub">Cần rà soát ngay</span></div>
+      </div>
+      <div class="mf-panel__body">
+        <div class="mf-panel__vis">
+          <div class="mf-ui-urg-head"><span>Dấu hiệu cảnh báo cần xử lý ngay</span></div>
+          <div class="mf-ui-urg-grid">
+            <div class="mf-ui-urg-item"><small>Hiệu năng</small><span>Tải chậm đột ngột</span></div>
+            <div class="mf-ui-urg-item"><small>Bất thường</small><span>Nhận spam ồ ạt</span></div>
+            <div class="mf-ui-urg-item"><small>Xâm nhập</small><span>Nghi chèn liên kết ẩn</span></div>
+          </div>
+        </div>
+        <div>
+          <h3>05. Website có dấu hiệu bất thường</h3>
+          <p>Trang web tải chậm đột ngột, nhận spam ồ ạt, nghi ngờ bị chèn liên kết ẩn hoặc từng gặp sự cố bảo mật cần rà soát lại toàn diện ngay lập tức.</p>
+          <a href="#dang-ky" class="mf-panel__ucta">Rà soát khẩn cấp ngay →</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</div>
+[/ux_html]
+[/section]
+
+<!-- ================= 7. QUY TRÌNH 5 BƯỚC (#quy-trinh) — VÒNG CUNG 180° ANIMATION ================= -->
+[section label="process" bg_color="#051530" padding="0px" class="mp-v2 mp-v2-process"]
+[scroll_to title="quy-trinh" link="quy-trinh"]
+[ux_html]
+<div id="quy-trinh">
+  <div class="mf-pp-head">
+    <span class="mf-pp-badge">QUY TRÌNH TRIỂN KHAI CHUẨN KIỂM ĐỊNH</span>
+    <h2>Quy trình Pentest 5 bước của MobiFone</h2>
+    <p>Triển khai bài bản, có kiểm soát chặt chẽ từ khâu tiếp nhận phạm vi đến tư vấn khắc phục và kiểm thử xác nhận lại.</p>
+  </div>
+  <div class="mf-arch-stage" id="mfProcessStage">
+    <div class="mf-callout mf-c-1 is-active" data-pstep="0"><small>Bước 01</small><h3>Xác định phạm vi &amp; quyền kiểm thử</h3><p>Tiếp nhận URL website, xác thực Mã số thuế ưu đãi, phân loại hệ thống và ký ủy quyền bảo mật (NDA).</p></div>
+    <div class="mf-callout mf-c-2" data-pstep="1"><small>Bước 02</small><h3>Lập kế hoạch &amp; thống nhất quy tắc</h3><p>Thống nhất phương án kiểm thử, khung giờ an toàn, đầu mối ứng cứu và quy tắc bảo vệ hệ thống.</p></div>
+    <div class="mf-callout mf-c-3" data-pstep="2"><small>Bước 03</small><h3>Thực hiện kiểm thử có kiểm soát</h3><p>Rà soát bằng công cụ chuyên dụng và mô phỏng tấn công thực tế dưới sự giám sát liên tục.</p></div>
+    <div class="mf-callout mf-c-4" data-pstep="3"><small>Bước 04</small><h3>Phân tích &amp; bàn giao báo cáo</h3><p>Xác thực lỗ hổng, loại bỏ cảnh báo giả, đánh giá tác động và bàn giao báo cáo phân tầng cho lãnh đạo, IT.</p></div>
+    <div class="mf-callout mf-c-5 is-final" data-pstep="4"><small>Bước 05 · Hoàn tất &amp; Retest</small><h3>Tư vấn khắc phục &amp; Retest</h3><p>Hướng dẫn đội ngũ IT vá lỗ hổng theo mức độ ưu tiên và kiểm thử xác nhận lại (Retest) theo cam kết.</p></div>
+    <div class="mf-arch-svg-wrap">
+      <svg class="mf-arch-svg" viewBox="0 0 680 390" role="img" aria-label="Sơ đồ vòng cung 5 bước Pentest">
+        <defs>
+          <linearGradient id="mfArcGrad" x1="0%" y1="50%" x2="100%" y2="50%"><stop offset="0%" stop-color="#0068FF"/><stop offset="55%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#10B981"/></linearGradient>
+          <radialGradient id="mfDomeGrad" cx="50%" cy="100%" r="75%"><stop offset="0%" stop-color="rgba(0,104,255,.22)"/><stop offset="100%" stop-color="rgba(8,25,56,.92)"/></radialGradient>
+        </defs>
+        <path d="M 176 348 A 164 164 0 0 1 504 348 Z" fill="url(#mfDomeGrad)" stroke="rgba(148,163,184,.22)" stroke-width="1.2"/>
+        <path d="M 216 348 A 124 124 0 0 1 464 348" fill="none" stroke="rgba(56,189,248,.16)" stroke-width="1" stroke-dasharray="3 5"/>
+        <path d="M 138.4 282.5 A 212 212 0 0 1 541.6 282.5" fill="none" stroke="rgba(148,163,184,.22)" stroke-width="4" stroke-linecap="round"/>
+        <path id="mfArcProgress" class="mf-arc-prog" d="M 138.4 282.5 A 212 212 0 0 1 541.6 282.5" fill="none" stroke="url(#mfArcGrad)" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="532.81" stroke-dashoffset="532.81"/>
+        <g data-pstep="0" style="cursor:pointer"><circle cx="138.4" cy="282.5" r="16" fill="#0068ff" stroke="#fff" stroke-width="2"/><text x="138.4" y="287" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">1</text></g>
+        <g data-pstep="1" style="cursor:pointer"><circle cx="215.4" cy="176.5" r="16" fill="#0d2246" stroke="#38bdf8" stroke-width="1.8"/><text x="215.4" y="181" text-anchor="middle" fill="#e2e8f0" font-size="12.5" font-weight="700">2</text></g>
+        <g data-pstep="2" style="cursor:pointer"><circle cx="340" cy="136" r="16" fill="#0d2246" stroke="#38bdf8" stroke-width="1.8"/><text x="340" y="140.5" text-anchor="middle" fill="#e2e8f0" font-size="12.5" font-weight="700">3</text></g>
+        <g data-pstep="3" style="cursor:pointer"><circle cx="464.6" cy="176.5" r="16" fill="#0d2246" stroke="#38bdf8" stroke-width="1.8"/><text x="464.6" y="181" text-anchor="middle" fill="#e2e8f0" font-size="12.5" font-weight="700">4</text></g>
+        <g data-pstep="4" style="cursor:pointer"><circle cx="541.6" cy="282.5" r="16" fill="#0d2246" stroke="#10b981" stroke-width="1.8"/><text x="541.6" y="287" text-anchor="middle" fill="#a7f3d0" font-size="12.5" font-weight="700">✓</text></g>
+      </svg>
+      <div class="mf-dome-core">
+        <span class="mf-dome-kicker" id="mfDomeKicker">GIAI ĐOẠN 01 / 05</span>
+        <div class="mf-dome-status" id="mfDomeStatus">Xác thực MST &amp; Ký NDA</div>
+        <div class="mf-dome-dots">
+          <button type="button" class="mf-dome-dot is-active" data-pstep="0" aria-label="Bước 1"></button>
+          <button type="button" class="mf-dome-dot" data-pstep="1" aria-label="Bước 2"></button>
+          <button type="button" class="mf-dome-dot" data-pstep="2" aria-label="Bước 3"></button>
+          <button type="button" class="mf-dome-dot" data-pstep="3" aria-label="Bước 4"></button>
+          <button type="button" class="mf-dome-dot is-final" data-pstep="4" aria-label="Bước 5"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+[/ux_html]
+[/section]
+
+<!-- ================= 8. 07 NHÓM KẾT QUẢ ĐẦU RA (#dau-ra — GIỮ NGUYÊN MEDIA ID) ================= -->
+[section label="outputs" bg_color="#ffffff" padding="56px 0px" class="mp-v2 mp outputs"]
+[scroll_to title="dau-ra" link="dau-ra"]
+[row h_align="center" class="heading"]
+[col span__sm="12"]
+<p><small>07 NHÓM KẾT QUẢ ĐẦU RA</small></p>
+<h2>Doanh nghiệp nhận được gì sau Pentest?</h2>
+<p>Chọn từng hạng mục để xem chi tiết tài liệu kỹ thuật và chứng nhận bàn giao.</p>
+[/col]
+[/row]
+[row h_align="center" class="output-row"]
+[col span__sm="12"]
+[tabgroup style="pills" type="vertical"]
+[tab title="01. Báo cáo tổng quan quản trị"]
+<div class="output-top"><small>ĐẦU RA 01 / 07</small>TÀI LIỆU PDF · DÀNH CHO LÃNH ĐẠO</div>
+<h3>Báo cáo tổng quan quản trị</h3>
+<p>Tóm lược hiện trạng bảo mật bằng ngôn ngữ trực quan, giúp Ban lãnh đạo nắm nhanh rủi ro cốt lõi và phân bổ nguồn lực hợp lý.</p>
+[ux_image id="13056"]
+[/tab]
+[tab title="02. Hồ sơ lỗ hổng kỹ thuật kèm minh chứng (PoC)"]
+<div class="output-top"><small>ĐẦU RA 02 / 07</small>HỒ SƠ KỸ THUẬT · DÀNH CHO ĐỘI IT</div>
+<h3>Hồ sơ lỗ hổng kỹ thuật kèm minh chứng (PoC)</h3>
+<p>Liệt kê chi tiết từng điểm yếu, vị trí <strong>URL/API bị ảnh hưởng</strong> và kịch bản tái hiện (Proof of Concept) để đội ngũ IT kiểm chứng chính xác.</p>
+[ux_image id="13060"]
+[/tab]
+[tab title="03. Xếp hạng mức độ rủi ro & tác động"]
+<div class="output-top"><small>ĐẦU RA 03 / 07</small>MA TRẬN PHÂN LOẠI 4 CẤP ĐỘ</div>
+<h3>Xếp hạng mức độ rủi ro &amp; tác động</h3>
+<p>Phân loại lỗ hổng theo 4 cấp độ (Nghiêm trọng, Cao, Trung bình, Thấp) gắn với khả năng bị khai thác và mức độ ảnh hưởng đến dữ liệu, vận hành.</p>
+[ux_image id="13067"]
+[/tab]
+[tab title="04. Lộ trình & khuyến nghị vá lỗi chi tiết"]
+<div class="output-top"><small>ĐẦU RA 04 / 07</small>HƯỚNG DẪN KHẮC PHỤC KỸ THUẬT</div>
+<h3>Lộ trình &amp; khuyến nghị vá lỗi chi tiết</h3>
+<p>Đề xuất giải pháp kỹ thuật thực tiễn theo thứ tự ưu tiên từ cấp bách đến dài hạn, giúp đội ngũ phát triển rút ngắn thời gian khắc phục.</p>
+[ux_image id="13073"]
+[/tab]
+[tab title="05. Cảnh báo khẩn khi có lỗ hổng nghiêm trọng"]
+<div class="output-top"><small>ĐẦU RA 05 / 07</small>THÔNG BÁO TỨC THỜI · ƯU TIÊN</div>
+<h3>Cảnh báo khẩn khi có lỗ hổng nghiêm trọng</h3>
+<p>Thông báo tức thời ngay khi phát hiện lỗ hổng nghiêm trọng, hỗ trợ doanh nghiệp khoanh vùng rủi ro sớm mà không cần chờ hết kỳ báo cáo.</p>
+[ux_image id="13077"]
+[/tab]
+[tab title="06. Kiểm thử xác nhận sau khắc phục (Retest)"]
+<div class="output-top"><small>ĐẦU RA 06 / 07</small>BIÊN BẢN XÁC NHẬN RETEST</div>
+<h3>Kiểm thử xác nhận sau khắc phục (Retest)</h3>
+<p>Kiểm tra lại các hạng mục lỗ hổng sau khi doanh nghiệp vá lỗi theo phạm vi thống nhất, <strong>xác nhận trạng thái khắc phục của từng lỗ hổng trong phạm vi kiểm thử lại</strong>.</p>
+[ux_image id="13086"]
+[/tab]
+[tab title="07. Giấy chứng nhận hoàn thành kiểm thử MobiFone"]
+<div class="output-top"><small>ĐẦU RA 07 / 07</small>CHỨNG NHẬN MOBIFONE TP.HCM</div>
+<h3>Giấy chứng nhận hoàn thành kiểm thử MobiFone</h3>
+<p>Cấp chứng nhận xác thực hệ thống đã được kiểm thử xâm nhập định kỳ bởi MobiFone TP.HCM, gia tăng niềm tin với khách hàng và đối tác.</p>
+[ux_image id="13048" width="55"]
+[/tab]
+[/tabgroup]
+[/col]
+[/row]
+[/section]
+
+<!-- ================= 9. FORM ĐĂNG KÝ (#dang-ky — GIỮ CF7 12939 + VALIDATE TIẾNG VIỆT + VIETQR) ================= -->
+[section label="signup" bg_color="#f6f8fb" padding="0px" class="mp-v2 mp-v2-signup"]
+[scroll_to title="dang-ky" link="dang-ky"]
+[row h_align="center"]
+[col span="12"]
+[ux_html]
+<div id="dang-ky" class="mf-signup-card">
+  <div class="mf-signup-head">
+    <div class="mf-signup-brand">
+      <span class="mf-signup-vlogo"><img data-vibrant-logo src="https://giaiphap.mobifone.vn/wp-content/uploads/2026/12/logo_horizontal-1.png" alt="Vibrant Ho Chi Minh City" width="76" height="32" /></span>
+      <div>
+        <span class="mf-alert-eyebrow">CHƯƠNG TRÌNH KÍCH CẦU VIBRANT HCMC</span>
+        <h2>Đăng ký nhận ưu đãi giảm 80% dịch vụ Pentest</h2>
+      </div>
+    </div>
+    <div class="mf-signup-quota">
+      <div class="mf-signup-quota-top"><span>Suất ưu đãi đã đăng ký:</span><strong style="color:#fde047">68 / 1.000 website</strong></div>
+      <div class="mf-signup-quota-track"><span></span></div>
+    </div>
+  </div>
+  <div class="mf-signup-body" id="mfSignupFormHost">
+[/ux_html]
+[contact-form-7 id="12939"]
+[ux_html]
+  </div>
+</div>
+[/ux_html]
+[/col]
+[/row]
+[/section]
+
+<!-- ================= 10. FAQ (#faq) ================= -->
+[section label="faq" bg_color="#ffffff" padding="56px 0px" class="mp-v2 mp faq"]
+[scroll_to title="faq" link="faq"]
+[row h_align="center" class="heading"]
+[col span__sm="12"]
+<p><small>GIẢI ĐÁP NHANH</small></p>
+<h2>Câu hỏi thường gặp</h2>
+<p>Các câu hỏi phổ biến nhất của doanh nghiệp trước khi đăng ký chương trình kích cầu Pentest giảm 80%.</p>
+[/col]
+[/row]
+[row h_align="center"]
+[col span__sm="12"]
+[accordion auto_open="false"]
+[accordion-item title="01. Điều kiện để được hưởng ưu đãi giảm 80% là gì?"]
+<p>Áp dụng cho 1.000 doanh nghiệp, hộ kinh doanh có Mã số thuế hợp lệ hưởng ứng chương trình kích cầu "Vibrant HCMC" của MobiFone TP.HCM trước ngày 28/02/2027 hoặc đến khi hết suất ưu đãi.</p>
+[/accordion-item]
+[accordion-item title="02. Website chưa có Site Test có đăng ký được không?"]
+<p>Hoàn toàn được. Chuyên gia MobiFone sẽ thực hiện Phương án 02 (Pentest thủ công có kiểm soát) trực tiếp trên web thật vào khung giờ thấp điểm, đảm bảo không gián đoạn kinh doanh.</p>
+[/accordion-item]
+[accordion-item title="03. Quá trình kiểm thử có làm sập web hay mất dữ liệu khách hàng không?"]
+<p>Không. Mọi kịch bản đều tuân thủ quy tắc an toàn đã thống nhất và cam kết bảo mật NDA, loại trừ các hình thức gây quá tải hoặc thay đổi dữ liệu thật.</p>
+[/accordion-item]
+[accordion-item title="04. Sau khi phát hiện lỗ hổng, đội IT có được hướng dẫn cách vá không?"]
+<p>Có. MobiFone bàn giao hồ sơ hướng dẫn khắc phục theo mức độ ưu tiên; doanh nghiệp có thể đăng ký Retest để xác nhận các điểm yếu đã được xử lý.</p>
+[/accordion-item]
+[accordion-item title="05. Sau khi gửi đăng ký, doanh nghiệp cần chuẩn bị gì?"]
+<p>MobiFone sẽ liên hệ xác nhận thông tin, thống nhất phạm vi website, phương án kiểm thử và khung giờ phù hợp. Hoạt động kiểm thử chỉ bắt đầu sau khi phạm vi và quyền kiểm thử được xác nhận.</p>
+[/accordion-item]
+[accordion-item title="06. Có được kiểm thử lại sau khi đã khắc phục lỗ hổng không?"]
+<p>Có. Doanh nghiệp có thể đăng ký Retest theo phạm vi đã thống nhất để xác nhận tình trạng khắc phục và nhận biên bản kết quả.</p>
+[/accordion-item]
+[/accordion]
+[/col]
+[/row]
+[/section]
+
+<!-- ================= 11. TIN TỨC MỚI NHẤT (#tin-moi-nhat) ================= -->
+[section label="blog-news" bg_color="#f6f8fb" padding="56px 0px" class="mp-v2 mp blog-news"]
+[scroll_to title="tin-moi-nhat" link="tin-moi-nhat"]
+[row h_align="center" class="blog-heading"]
+[col span="8" span__sm="12"]
+<p><small>TIN TỨC &amp; KIẾN THỨC</small></p>
+<h2>Tin tức mới nhất</h2>
+[/col]
+[col span="4" span__sm="12"]
+[button text="Xem thêm ↗" radius="10" link="https://giaiphap.mobifone.vn/blog/"]
+[/col]
+[/row]
+[row h_align="center" class="blog-posts-row"]
+[col span__sm="12"]
+[blog_posts style="normal" type="row" columns="3" columns__sm="1" columns__md="2" posts="3" title_size="large" show_date="text" excerpt="false" show_category="true" comments="false" image_height="56.25%" image_size="large" text_align="left" class="pentest-news-posts"]
+[/col]
+[/row]
+[/section]
+
+<!-- ================= 12. FINAL CTA + CORPORATE FOOTER ================= -->
+[section label="final-cta" bg_color="#051530" padding="0px" class="mp-v2 mp-v2-footer"]
+[ux_html]
+<div class="mf-wrap">
+  <div class="mf-final-card">
+    <div>
+      <span class="mf-alert-eyebrow">CHỦ ĐỘNG BẢO VỆ WEBSITE</span>
+      <h2>Đừng chờ sự cố xảy ra — kiểm tra bảo mật website ngay hôm nay.</h2>
+      <p>Đăng ký tư vấn Pentest để chọn phương án phù hợp và giữ suất ưu đãi giảm 80%.</p>
+    </div>
+    <a href="#dang-ky" class="mf-promo-btn">Đăng ký kiểm thử ngay →</a>
+  </div>
+  <div class="mf-footer-corp">
+    <div class="mf-fc-list">
+      <div class="mf-fc-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v5"/><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/></svg>
+        <div><strong>Tổng công ty Viễn Thông MobiFone</strong>Số 01 phố Phạm Văn Bạch, Phường Cầu Giấy, Thành phố Hà Nội</div>
+      </div>
+      <div class="mf-fc-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>
+        <a href="tel:+842437831800" style="color:#e2e8f0!important;text-decoration:none">(+84-24) 3783 1800</a>
+      </div>
+      <div class="mf-fc-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
+        <span>(+84-24) 3783 1734</span>
+      </div>
+    </div>
+    <div>
+      <div class="mf-fc-head">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>TỔNG ĐÀI HỖ TRỢ KHÁCH HÀNG:</span>
+      </div>
+      <p class="mf-fc-call"><a href="tel:1556">1556</a> / <a href="tel:0908144144">0908144144</a> (miễn phí): Thuê bao MobiFone và Gmobile</p>
+      <p class="mf-fc-call"><a href="tel:0908144144">0908144144</a> (tính phí): Thuê bao mạng khác, cố định, quốc tế.</p>
+    </div>
+    <div>
+      <p class="mf-fc-legal">Giấy chứng nhận đăng ký doanh nghiệp: Mã số doanh nghiệp: 0100686209, Đăng ký thay đổi lần thứ 14 ngày 31/12/2025, cấp bởi Sở Tài chính Thành phố Hà Nội.</p>
+      <a class="mf-bca-badge" href="https://bocongan.gov.vn/" target="_blank" rel="noopener noreferrer" aria-label="Cổng thông tin điện tử Bộ Công an">
+        <svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" fill="#d97706" stroke="#b45309" stroke-width="1.5"/>
+          <circle cx="20" cy="20" r="13" fill="#dc2626" stroke="#fde047" stroke-width="1.6"/>
+          <path d="M20 10.5l2.2 6.4h6.8l-5.5 4 2.1 6.5L20 23.4l-5.6 4 2.1-6.5-5.5-4h6.8z" fill="#fde047"/>
+        </svg>
+        <span class="mf-bca-txt"><small>CỔNG THÔNG TIN ĐIỆN TỬ</small><strong>BỘ CÔNG AN</strong></span>
+      </a>
+    </div>
+    <div>
+      <a class="mf-bct-badge" href="http://online.gov.vn/" target="_blank" rel="noopener noreferrer" aria-label="Đã đăng ký Bộ Công Thương">
+        <svg width="146" height="54" viewBox="0 0 180 66" fill="none" aria-hidden="true">
+          <rect x="44" y="12" width="132" height="42" rx="6" fill="#cc1f26"/>
+          <circle cx="33" cy="33" r="28" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+          <circle cx="33" cy="33" r="21" fill="#cc1f26"/>
+          <path d="M23 33.5l7 7 13-14" stroke="#ffffff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="114" y="31" text-anchor="middle" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="14.5" font-weight="800">ĐÃ ĐĂNG KÝ</text>
+          <text x="114" y="46" text-anchor="middle" fill="#ffe4e6" font-family="system-ui,-apple-system,sans-serif" font-size="10.2" font-weight="600">BỘ CÔNG THƯƠNG</text>
+        </svg>
+      </a>
+    </div>
+  </div>
+  <div class="mf-footer-bottom">
+    <span>© 2026 Tổng công ty Viễn Thông MobiFone · Chương trình kích cầu “Vibrant HCMC”. Bảo lưu mọi quyền.</span>
+    <div class="mf-footer-links">
+      <a href="tel:0938828282">Hotline Pentest: 0938 828 282</a>
+      <a href="#dang-ky">Đăng ký ưu đãi 80%</a>
+    </div>
+  </div>
+</div>
+<div class="mf-float-dock" id="mfFloatDock" aria-label="Liên hệ nhanh MobiFone">
+  <a class="mf-fab mf-fab--zalo" href="https://zalo.me/0938828282" target="_blank" rel="noopener noreferrer" aria-label="Chat Zalo MobiFone">
+    <span class="mf-fab__tip">Chat Zalo · 0938 828 282</span>
+    <span class="mf-fab__core">
+      <svg width="26" height="26" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <rect x="3" y="4" width="30" height="28" rx="8" fill="#ffffff"/>
+        <circle cx="18.5" cy="17" r="10.2" fill="#0088ff"/>
+        <path d="M10.5 23.5 8.5 27.2l4.4-1.3" fill="#0088ff"/>
+        <text x="18.5" y="20.4" text-anchor="middle" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="8.6" font-weight="800">Zalo</text>
+      </svg>
+    </span>
+  </a>
+  <a class="mf-fab mf-fab--phone" href="tel:0938828282" aria-label="Gọi Hotline 0938 828 282">
+    <span class="mf-fab__tip">Hotline · 0938 828 282</span>
+    <span class="mf-fab__core">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+      </svg>
+    </span>
+  </a>
+</div>
+[/ux_html]
+[/section]
+
+<!-- ================= INTERACTIVE ENGINE: HEADER, 5 SEGMENTS, 5-STEP ARCH, PLAN AUTO-SELECT, VIETQR, VALIDATION & THREE.JS GLOBE ================= -->
+[ux_html]
+<script>
+(function(){
+  if(window.__mfPentestInit)return;window.__mfPentestInit=true;
+  var reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* 1. Sticky Header shadow, Mobile Drawer, Exact-Offset Navigation & Live Scroll-Spy */
+  var floatDock=document.getElementById('mfFloatDock');
+  if(floatDock&&document.querySelector('#button-contact-vr,.hotline-phone-ring-wrap,.zalo-chat-widget,[class*="contact-vr"]')){
+    floatDock.style.display='none';
+  }
+  var navEl=document.querySelector('.mp-v2-nav');
+  var burger=document.getElementById('mfMobileToggle');
+  var drawer=document.getElementById('mfMobileDrawer');
+  var navLinks=document.querySelectorAll('.mf-sh-link');
+  var drawerLinks=document.querySelectorAll('.mf-sh-drawer a[href^="#"]');
+  var navCta=document.querySelector('.mf-sh-cta');
+  var lockSpyUntil=0;
+  function resolveSection(id){
+    var el=document.getElementById(id)||document.getElementById(id+'-anchor')||document.querySelector('[name="'+id+'"],[data-link="#'+id+'"]');
+    return el?(el.closest('section')||el):null;
+  }
+  function setActiveHeaderTab(href){
+    navLinks.forEach(function(a){
+      var on=a.getAttribute('href')===href;
+      a.classList.toggle('is-active',on);
+      if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+    });
+    drawerLinks.forEach(function(a){a.classList.toggle('is-active',a.getAttribute('href')===href);});
+    if(navCta)navCta.classList.toggle('is-active',href==='#dang-ky');
+  }
+  function scrollToSection(hash){
+    if(!hash||hash==='#')return;
+    var sec=resolveSection(hash.replace(/^#/,''));
+    if(!sec)return;
+    var navH=navEl?navEl.getBoundingClientRect().height:74;
+    var topY=sec.getBoundingClientRect().top+window.scrollY-navH;
+    window.scrollTo({top:Math.max(0,topY),behavior:reduceMotion?'auto':'smooth'});
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function(link){
+    var href=link.getAttribute('href');
+    if(!href||href.length<2)return;
+    link.addEventListener('click',function(e){
+      var id=href.slice(1);
+      if(id==='top'){
+        e.preventDefault();
+        lockSpyUntil=Date.now()+700;
+        setActiveHeaderTab('');
+        window.scrollTo({top:0,behavior:reduceMotion?'auto':'smooth'});
+        return;
+      }
+      if(resolveSection(id)){
+        e.preventDefault();
+        if(drawer)drawer.classList.remove('is-open');
+        lockSpyUntil=Date.now()+750;
+        setActiveHeaderTab(href);
+        scrollToSection(href);
+      }
+    });
+  });
+  if(burger&&drawer){
+    burger.addEventListener('click',function(){drawer.classList.toggle('is-open');});
+  }
+  var spySections=[
+    ['thuc-trang','#thuc-trang'],
+    ['so-sanh','#so-sanh'],
+    ['nganh-nghe','#nganh-nghe'],
+    ['quy-trinh','#quy-trinh'],
+    ['dau-ra','#dau-ra'],
+    ['dang-ky','#dang-ky'],
+    ['faq','#faq'],
+    ['tin-moi-nhat','']
+  ].map(function(pair){return {el:resolveSection(pair[0]),href:pair[1]};}).filter(function(item){return !!item.el;});
+  var spyRaf=false;
+  function updateHeaderSpy(){
+    spyRaf=false;
+    if(navEl)navEl.classList.toggle('is-scrolled',window.scrollY>12);
+    if(Date.now()<lockSpyUntil)return;
+    var navH=navEl?navEl.getBoundingClientRect().height:74;
+    var triggerY=navH+Math.min(window.innerHeight*0.26,200);
+    var activeHref='';
+    for(var i=0;i<spySections.length;i++){
+      var rect=spySections[i].el.getBoundingClientRect();
+      if(rect.top<=triggerY){activeHref=spySections[i].href;}
+      else{break;}
+    }
+    setActiveHeaderTab(activeHref);
+  }
+  function onScrollSpy(){if(!spyRaf){spyRaf=true;requestAnimationFrame(updateHeaderSpy);}}
+  window.addEventListener('scroll',onScrollSpy,{passive:true});
+  window.addEventListener('resize',onScrollSpy,{passive:true});
+  window.addEventListener('wheel',function(){lockSpyUntil=0;},{passive:true});
+  window.addEventListener('touchstart',function(){lockSpyUntil=0;},{passive:true});
+  updateHeaderSpy();
+  /* 2. Plan 01/02 Executive Card Pointer Sheen & Auto-Select CF7 Dropdown */
+  var planCards=document.querySelectorAll('.mf-pl-card');
+  planCards.forEach(function(card){
+    card.addEventListener('mousemove',function(e){var r=card.getBoundingClientRect();card.style.setProperty('--mx',(e.clientX-r.left)+'px');card.style.setProperty('--my',(e.clientY-r.top)+'px');});
+    card.addEventListener('click',function(){planCards.forEach(function(c){c.classList.remove('is-selected');});card.classList.add('is-selected');});
+  });
+  function selectCf7Plan(planText){
+    var host=document.getElementById('mfSignupFormHost');if(!host||!planText)return;
+    var sel=host.querySelector('select');if(!sel)return;
+    for(var i=0;i<sel.options.length;i++){
+      if(sel.options[i].text.indexOf(planText)!==-1||sel.options[i].value.indexOf(planText)!==-1){
+        sel.selectedIndex=i;sel.dispatchEvent(new Event('change',{bubbles:true}));
+        sel.classList.add('mf-select-pulse');setTimeout(function(){sel.classList.remove('mf-select-pulse');},1200);break;
+      }
+    }
+  }
+  document.querySelectorAll('[data-select-plan]').forEach(function(btn){
+    btn.addEventListener('click',function(){selectCf7Plan(btn.getAttribute('data-select-plan'));});
+  });
+  /* 3. Hero Domain Input -> Auto-fill CF7 URL & Scroll */
+  var heroForm=document.getElementById('mfHeroDomainForm');
+  var heroInput=document.getElementById('mfHeroDomainInput');
+  if(heroForm&&heroInput){
+    heroForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      var val=heroInput.value.trim();
+      var host=document.getElementById('mfSignupFormHost');
+      if(val&&host){
+        var urlInp=host.querySelector('input[type="url"],input[placeholder*="http"],input[name*="web"],input[name*="url"]');
+        if(urlInp){urlInp.value=/^https?:\/\//i.test(val)?val:'https://'+val;urlInp.dispatchEvent(new Event('input',{bubbles:true}));}
+      }
+      scrollToSection('#dang-ky');
+    });
+  }
+  /* 4. 5 Customer Segments Expanding Deck */
+  var deck=document.getElementById('mfSegDeck');
+  if(deck){
+    var panels=deck.querySelectorAll('.mf-panel');var segIdx=4;var segTimer=null;var segHover=false;
+    function setSeg(i){segIdx=i;panels.forEach(function(p,idx){p.classList.toggle('is-active',idx===i);});}
+    panels.forEach(function(p,idx){
+      p.addEventListener('mouseenter',function(){segHover=true;setSeg(idx);});
+      p.addEventListener('click',function(){segHover=true;setSeg(idx);});
+    });
+    deck.addEventListener('mouseleave',function(){segHover=false;});
+    if(!reduceMotion){segTimer=setInterval(function(){if(!segHover)setSeg((segIdx+1)%panels.length);},4800);}
+  }
+  /* 5. 5-Step Semicircular Process Arch Animation */
+  var pStage=document.getElementById('mfProcessStage');
+  if(pStage){
+    var statuses=['Xác thực MST & Ký NDA','Khung giờ & Quy tắc an toàn','Mô phỏng tấn công có kiểm soát','Báo cáo phân tầng Lãnh đạo & IT','Hỗ trợ vá lỗi & Retest xác nhận'];
+    var arc=document.getElementById('mfArcProgress');var kicker=document.getElementById('mfDomeKicker');var stEl=document.getElementById('mfDomeStatus');
+    var pIdx=0;var pHover=false;
+    function setStep(i){
+      pIdx=i;
+      if(arc)arc.style.strokeDashoffset=String(532.81*(1-i*0.25));
+      if(kicker)kicker.textContent='GIAI ĐOẠN 0'+(i+1)+' / 05';
+      if(stEl)stEl.textContent=statuses[i];
+      pStage.querySelectorAll('.mf-callout,.mf-dome-dot').forEach(function(el){el.classList.toggle('is-active',Number(el.getAttribute('data-pstep'))===i);});
+    }
+    pStage.querySelectorAll('[data-pstep]').forEach(function(el){
+      var idx=Number(el.getAttribute('data-pstep'));
+      el.addEventListener('mouseenter',function(){pHover=true;setStep(idx);});
+      el.addEventListener('click',function(){pHover=true;setStep(idx);});
+    });
+    pStage.addEventListener('mouseleave',function(){pHover=false;});
+    if(!reduceMotion){setInterval(function(){if(!pHover)setStep((pIdx+1)%5);},3800);}
+  }
+  /* 5B. 07 Deliverables Vertical Cinema Reel Transition + Mobile Dropdown Switcher (Preview + WordPress Flatsome) */
+  function buildMobileTabBar(labels,onPick){
+    var bar=document.createElement('div');
+    bar.className='mf-out-mbar';
+    var opts=labels.map(function(txt,i){return '<option value="'+i+'">'+txt.replace(/</g,'&lt;')+'</option>';}).join('');
+    bar.innerHTML='<div class="mf-out-mselect-wrap"><label class="mf-out-mlabel">Chọn hạng mục đầu ra (01 – 0'+labels.length+')</label><div class="mf-out-mfield"><select class="mf-out-mselect" aria-label="Chọn hạng mục trong 07 đầu ra">'+opts+'</select><svg class="mf-out-mchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></div></div><div class="mf-out-mctrl"><button type="button" class="mf-out-mbtn" data-dir="-1">← Trước</button><span class="mf-out-mcount">01 / 0'+labels.length+'</span><button type="button" class="mf-out-mbtn" data-dir="1">Tiếp →</button></div>';
+    var selEl=bar.querySelector('.mf-out-mselect');
+    var cntEl=bar.querySelector('.mf-out-mcount');
+    var cur=0,total=labels.length;
+    function sync(i){
+      cur=i;
+      selEl.value=String(i);
+      cntEl.textContent='0'+(i+1)+' / 0'+total;
+    }
+    selEl.addEventListener('change',function(){onPick(Number(selEl.value));});
+    bar.querySelectorAll('.mf-out-mbtn').forEach(function(b){
+      b.addEventListener('click',function(){
+        var dir=Number(b.getAttribute('data-dir'));
+        onPick((cur+dir+total)%total);
+      });
+    });
+    return {el:bar,sync:sync};
+  }
+  var uxTabBtns=document.querySelectorAll('[data-uxtab]');
+  var uxTabPanels=document.querySelectorAll('[data-uxpanel]');
+  if(uxTabBtns.length&&uxTabPanels.length){
+    var curUxIdx=0,uxCleanTimer=null,uxMobBar=null;
+    function switchUxTab(idx){
+      if(idx===curUxIdx)return;
+      var prevPanel=document.querySelector('[data-uxpanel="'+curUxIdx+'"]');
+      var nextPanel=document.querySelector('[data-uxpanel="'+idx+'"]');
+      curUxIdx=idx;
+      uxTabBtns.forEach(function(b){b.classList.toggle('is-active',Number(b.getAttribute('data-uxtab'))===idx);});
+      if(uxMobBar)uxMobBar.sync(idx);
+      clearTimeout(uxCleanTimer);
+      uxTabPanels.forEach(function(p){
+        if(p!==prevPanel&&p!==nextPanel){p.classList.remove('is-active','is-entering','is-leaving');}
+      });
+      if(prevPanel){
+        prevPanel.classList.remove('is-active','is-entering','is-leaving');
+        void prevPanel.offsetWidth;
+        prevPanel.classList.add('is-leaving');
+      }
+      if(nextPanel){
+        nextPanel.classList.remove('is-leaving','is-entering');
+        void nextPanel.offsetWidth;
+        nextPanel.classList.add('is-active','is-entering');
+      }
+      uxCleanTimer=setTimeout(function(){
+        if(prevPanel)prevPanel.classList.remove('is-leaving');
+        if(nextPanel)nextPanel.classList.remove('is-entering');
+      },560);
+    }
+    var uxTabsWrap=document.querySelector('.ux-tabs');
+    var uxPanelsWrap=document.querySelector('.ux-tab-panels');
+    if(uxTabsWrap&&uxPanelsWrap){
+      uxMobBar=buildMobileTabBar(Array.from(uxTabBtns).map(function(b){return b.textContent.trim();}),switchUxTab);
+      uxTabsWrap.insertBefore(uxMobBar.el,uxPanelsWrap);
+    }
+    uxTabBtns.forEach(function(btn){
+      btn.addEventListener('click',function(){switchUxTab(Number(btn.getAttribute('data-uxtab')));});
+    });
+  }
+  var wpTabNav=document.querySelectorAll('.mp-v2.outputs .nav li a');
+  var wpTabPanels=document.querySelectorAll('.mp-v2.outputs .tab-panels > .panel');
+  if(wpTabNav.length&&wpTabPanels.length){
+    var curWpIdx=0,wpCleanTimer=null,wpMobBar=null;
+    var wpTabbed=document.querySelector('.mp-v2.outputs .tabbed-content');
+    var wpPanelsBox=document.querySelector('.mp-v2.outputs .tab-panels');
+    if(wpTabbed&&wpPanelsBox){
+      wpMobBar=buildMobileTabBar(Array.from(wpTabNav).map(function(a){return a.textContent.trim();}),function(idx){
+        if(wpTabNav[idx])wpTabNav[idx].click();
+      });
+      wpTabbed.insertBefore(wpMobBar.el,wpPanelsBox);
+    }
+    wpTabNav.forEach(function(link,idx){
+      link.addEventListener('click',function(){
+        if(idx===curWpIdx)return;
+        var prevP=wpTabPanels[curWpIdx],nextP=wpTabPanels[idx];
+        curWpIdx=idx;
+        if(wpMobBar)wpMobBar.sync(idx);
+        clearTimeout(wpCleanTimer);
+        wpTabPanels.forEach(function(p){if(p!==prevP&&p!==nextP)p.classList.remove('is-entering','is-leaving');});
+        if(prevP){prevP.classList.remove('is-entering','is-leaving');void prevP.offsetWidth;prevP.classList.add('is-leaving');}
+        if(nextP){nextP.classList.remove('is-leaving','is-entering');void nextP.offsetWidth;nextP.classList.add('is-entering');}
+        wpCleanTimer=setTimeout(function(){
+          if(prevP)prevP.classList.remove('is-leaving');
+          if(nextP)nextP.classList.remove('is-entering');
+        },560);
+      });
+    });
+  }
+  /* 6. CF7 Per-field Vietnamese Validation (1:1 parity with React Zod schema) + Check All ONLY on Submit + VietQR */
+  var host=document.getElementById('mfSignupFormHost');
+  if(host){
+    var formEl=host.querySelector('form');
+    if(formEl)formEl.setAttribute('novalidate','novalidate');
+    var sel=host.querySelector('select');
+    if(sel&&sel.options.length&&sel.options[0].text.indexOf('Please choose')!==-1){sel.options[0].text='— Chọn phương án / hiện trạng website —';}
+    var compInp=host.querySelector('input[placeholder*="Công ty"],input[name*="company"],input[name*="doanh"]');
+    var taxInp=host.querySelector('input[placeholder*="thuế"],input[placeholder*="MST"],input[name*="mst"],input[name*="tax"]');
+    var urlInp=host.querySelector('input[type="url"],input[placeholder*="http"],input[name*="url"],input[name*="web"]');
+    var nameInp=host.querySelector('input[placeholder*="họ và tên"],input[name*="your-name"],input[name*="fullname"],input[name*="hoten"]');
+    var posInp=host.querySelector('input[placeholder*="CEO"],input[name*="role"],input[name*="position"],input[name*="chucvu"]');
+    var phoneInp=host.querySelector('input[type="tel"],input[placeholder*="điện thoại"],input[name*="phone"],input[name*="tel"]');
+    var emailInp=host.querySelector('input[type="email"],input[name*="email"]');
+    var consentInp=host.querySelector('input[type="checkbox"]');
+    var DOMAIN_RE=/^(https?:\/\/)?([a-zA-Z0-9-]+\.)+[a-zA-Z]{2,}(\/[^\s]*)?$/;
+    var TAX_RE=/^\d{10}(-\d{3})?$/;
+    var PHONE_RE=/^(0|\+84)(3|5|7|8|9)\d{8}$/;
+    var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    function getErrWrap(el){
+      if(!el)return null;
+      if(el.type==='checkbox')return el.closest('.cf7-consent-wrap,.cf7-bottom,p')||el.parentElement;
+      return el.closest('p')||el.closest('.wpcf7-form-control-wrap')||el.parentElement;
+    }
+    function showErr(el,msg){
+      if(!el)return;var wrap=getErrWrap(el);if(!wrap)return;
+      var err=wrap.querySelector('.mf-field-err');
+      if(!msg){
+        el.classList.remove('mf-input-invalid');el.removeAttribute('aria-invalid');
+        if(err)err.remove();return;
+      }
+      el.classList.add('mf-input-invalid');el.setAttribute('aria-invalid','true');
+      if(!err){err=document.createElement('p');err.className='mf-field-err';err.setAttribute('role','alert');wrap.appendChild(err);}
+      err.textContent=msg;
+    }
+    function validateField(key){
+      if(key==='companyName'&&compInp){
+        var v=compInp.value.trim();
+        var m=!v?'Vui lòng nhập tên doanh nghiệp hoặc hộ kinh doanh.':v.length<2?'Tên doanh nghiệp cần tối thiểu 2 ký tự.':'';
+        showErr(compInp,m);return !m;
+      }
+      if(key==='taxCode'&&taxInp){
+        var v2=taxInp.value.trim();
+        var m2=!v2?'Vui lòng nhập mã số thuế để xác thực ưu đãi 80%.':!TAX_RE.test(v2)?'Mã số thuế phải gồm 10 chữ số (hoặc 13 chữ số dạng 0100686209-001).':'';
+        showErr(taxInp,m2);return !m2;
+      }
+      if(key==='websiteUrl'&&urlInp){
+        var v3=urlInp.value.trim();
+        var m3=!v3?'Vui lòng nhập địa chỉ website cần kiểm thử.':!DOMAIN_RE.test(v3)?'Địa chỉ website chưa đúng định dạng (VD: https://tenmiencuaban.vn).':'';
+        showErr(urlInp,m3);return !m3;
+      }
+      if(key==='planOption'&&sel){
+        var v4=(sel.value||'').trim();
+        var m4=!v4?'Vui lòng chọn hiện trạng Site Test (Staging) hoặc phương án kiểm thử.':'';
+        showErr(sel,m4);return !m4;
+      }
+      if(key==='fullName'&&nameInp){
+        var v5=nameInp.value.trim();
+        var m5=!v5?'Vui lòng nhập họ và tên người liên hệ.':v5.length<2?'Họ và tên cần tối thiểu 2 ký tự.':'';
+        showErr(nameInp,m5);return !m5;
+      }
+      if(key==='position'&&posInp){
+        var v6=posInp.value.trim();
+        var m6=!v6?'Vui lòng nhập chức vụ người liên hệ.':v6.length<2?'Chức vụ cần tối thiểu 2 ký tự.':v6.length>100?'Chức vụ không vượt quá 100 ký tự.':'';
+        showErr(posInp,m6);return !m6;
+      }
+      if(key==='phone'&&phoneInp){
+        var raw=phoneInp.value.trim();var clean=raw.replace(/[\s.-]/g,'');
+        var m7=!raw?'Vui lòng nhập số điện thoại (Zalo) để chuyên gia liên hệ.':!PHONE_RE.test(clean)?'Số điện thoại Việt Nam chưa hợp lệ (VD: 0938828282).':'';
+        showErr(phoneInp,m7);return !m7;
+      }
+      if(key==='email'&&emailInp){
+        var v8=emailInp.value.trim();
+        var m8=!v8?'Vui lòng nhập email doanh nghiệp.':!EMAIL_RE.test(v8)?'Địa chỉ email chưa đúng định dạng (VD: email@congty.vn).':'';
+        showErr(emailInp,m8);return !m8;
+      }
+      if(key==='consent'&&consentInp){
+        var m9=!consentInp.checked?'Vui lòng xác nhận đồng ý với Chính sách bảo vệ dữ liệu cá nhân của MobiFone.':'';
+        showErr(consentInp,m9);return !m9;
+      }
+      return true;
+    }
+    var fieldBindings=[
+      ['companyName',compInp,'input'],['taxCode',taxInp,'input'],['websiteUrl',urlInp,'input'],
+      ['planOption',sel,'change'],['fullName',nameInp,'input'],['position',posInp,'input'],
+      ['phone',phoneInp,'input'],['email',emailInp,'input']
+    ];
+    fieldBindings.forEach(function(b){
+      var key=b[0],el=b[1],ev=b[2];if(!el)return;
+      el.addEventListener(ev,function(){
+        validateField(key);
+        var okBox=document.getElementById('cf7MockSuccess');if(okBox)okBox.style.display='none';
+      });
+      el.addEventListener('blur',function(){validateField(key);});
+    });
+    if(consentInp){
+      consentInp.addEventListener('change',function(){
+        if(consentInp.checked)showErr(consentInp,'');
+        var okBox=document.getElementById('cf7MockSuccess');if(okBox)okBox.style.display='none';
+      });
+    }
+    /* Style 3: Inline Green Chip next to Tax Label + Floating Popover on Hover/Click (0px layout shift!) */
+    if(taxInp){
+      var taxHost=getErrWrap(taxInp);
+      if(taxHost)taxHost.classList.add('mf-tax-field-host');
+      var chipAnchor=document.createElement('span');
+      chipAnchor.className='mf-tax-chip-anchor';
+      if(taxHost)taxHost.appendChild(chipAnchor);
+      document.addEventListener('click',function(ev){
+        if(!chipAnchor.contains(ev.target))chipAnchor.classList.remove('is-open');
+      });
+      document.addEventListener('keydown',function(ev){
+        if(ev.key==='Escape')chipAnchor.classList.remove('is-open');
+      });
+      var taxCache={};var taxTimer=null;
+      function clearChip(){
+        chipAnchor.innerHTML='';chipAnchor.classList.remove('is-open');
+        taxInp.classList.remove('mf-input-verified');
+        if(compInp)compInp.classList.remove('mf-input-verified');
+      }
+      function renderVerifiedChip(d){
+        var st=(d.status||'').toLowerCase().indexOf('dang hoat dong')!==-1?'NNT đang hoạt động':(d.status||'NNT đang hoạt động');
+        chipAnchor.innerHTML='<button type="button" class="mf-tax-chip mf-tax-chip--ok" aria-label="Xem chi tiết doanh nghiệp đã xác thực"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Đã xác thực · '+st+'</span></button><div class="mf-tax-popover" role="tooltip"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.1" style="flex-shrink:0;margin-top:2px"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><div class="mf-vietqr-box__name"></div><div class="mf-vietqr-box__addr"></div><div class="mf-vietqr-box__status"></div></div></div>';
+        chipAnchor.querySelector('.mf-vietqr-box__name').textContent=d.name;
+        chipAnchor.querySelector('.mf-vietqr-box__addr').textContent=d.address||'';
+        chipAnchor.querySelector('.mf-vietqr-box__status').textContent=st;
+        chipAnchor.querySelector('.mf-tax-chip').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();chipAnchor.classList.toggle('is-open');});
+        taxInp.classList.add('mf-input-verified');
+        if(compInp){compInp.value=d.name;compInp.classList.add('mf-input-verified');validateField('companyName');}
+      }
+      function renderWarnChip(msg){
+        chipAnchor.innerHTML='<button type="button" class="mf-tax-chip mf-tax-chip--warn"><span>Chưa tìm thấy MST</span></button><div class="mf-tax-popover mf-tax-popover--warn" role="tooltip"></div>';
+        chipAnchor.querySelector('.mf-tax-popover').textContent=msg;
+        chipAnchor.querySelector('.mf-tax-chip').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();chipAnchor.classList.toggle('is-open');});
+      }
+      taxInp.addEventListener('input',function(){
+        var code=taxInp.value.trim();clearTimeout(taxTimer);
+        if(!TAX_RE.test(code)){clearChip();return;}
+        taxTimer=setTimeout(function(){
+          if(taxCache[code]){renderVerifiedChip(taxCache[code]);return;}
+          chipAnchor.innerHTML='<span class="mf-tax-chip mf-tax-chip--load">Đang xác thực...</span>';
+          fetch('https://api.vietqr.io/v2/business/'+encodeURIComponent(code)).then(function(r){return r.json();}).then(function(j){
+            if(j&&j.code==='00'&&j.data&&j.data.name){taxCache[code]=j.data;renderVerifiedChip(j.data);}
+            else{renderWarnChip('Không tìm thấy doanh nghiệp với MST này trên VietQR. Bạn vẫn có thể tự nhập tên doanh nghiệp.');}
+          }).catch(function(){
+            renderWarnChip('Chưa thể kết nối VietQR lúc này. Bạn vẫn có thể tự nhập tên doanh nghiệp.');
+          });
+        },350);
+      });
+    }
+    /* Check ALL fields ONLY when clicking Submit + Anti-double-submit + 30s Cooldown after success */
+    if(formEl){
+      var submitBtn=formEl.querySelector('button[type="submit"],input[type="submit"]');
+      var origLabel=submitBtn?(submitBtn.tagName==='INPUT'?submitBtn.value:submitBtn.textContent):'Gửi đăng ký giữ suất 80%';
+      var COOLDOWN_KEY='mf_pentest_submit_until';
+      var COOLDOWN_SEC=30;
+      var cdTimer=null,sendGuardTimer=null,isSending=false;
+      function setBtn(disabled,label){
+        if(!submitBtn)return;
+        submitBtn.disabled=disabled;
+        if(submitBtn.tagName==='INPUT')submitBtn.value=label;else submitBtn.textContent=label;
+      }
+      function readUntil(){
+        try{return Number(localStorage.getItem(COOLDOWN_KEY)||0);}catch(_e){return 0;}
+      }
+      function writeUntil(ts){
+        try{if(ts)localStorage.setItem(COOLDOWN_KEY,String(ts));else localStorage.removeItem(COOLDOWN_KEY);}catch(_e){}
+      }
+      function getRem(){return Math.max(0,Math.ceil((readUntil()-Date.now())/1000));}
+      function tickCooldown(){
+        var rem=getRem();
+        if(rem>0){
+          setBtn(true,'Đã gửi · Gửi lại sau '+rem+'s');
+        }else{
+          clearInterval(cdTimer);cdTimer=null;writeUntil(0);
+          if(!isSending)setBtn(false,origLabel);
+        }
+      }
+      function startCooldown(sec){
+        isSending=false;clearTimeout(sendGuardTimer);
+        writeUntil(Date.now()+sec*1000);
+        tickCooldown();
+        clearInterval(cdTimer);
+        cdTimer=setInterval(tickCooldown,500);
+      }
+      function unlockSending(){
+        isSending=false;clearTimeout(sendGuardTimer);
+        if(getRem()<=0)setBtn(false,origLabel);
+      }
+      if(getRem()>0){tickCooldown();cdTimer=setInterval(tickCooldown,500);}
+      var wpcf7Wrap=formEl.closest('.wpcf7')||host;
+      if(wpcf7Wrap){
+        wpcf7Wrap.addEventListener('wpcf7mailsent',function(){startCooldown(COOLDOWN_SEC);});
+        ['wpcf7invalid','wpcf7mailfailed','wpcf7spam','wpcf7aborted'].forEach(function(evName){
+          wpcf7Wrap.addEventListener(evName,unlockSending);
+        });
+      }
+      formEl.addEventListener('submit',function(e){
+        if(isSending||getRem()>0){
+          e.preventDefault();e.stopImmediatePropagation();return false;
+        }
+        var order=[['companyName',compInp],['taxCode',taxInp],['websiteUrl',urlInp],['planOption',sel],['fullName',nameInp],['position',posInp],['phone',phoneInp],['email',emailInp],['consent',consentInp]];
+        var firstBad=null;
+        order.forEach(function(pair){
+          var ok=validateField(pair[0]);
+          if(!ok&&!firstBad&&pair[1])firstBad=pair[1];
+        });
+        var okBox=document.getElementById('cf7MockSuccess');
+        if(firstBad){
+          e.preventDefault();e.stopImmediatePropagation();
+          if(okBox)okBox.style.display='none';
+          firstBad.focus();
+          return false;
+        }
+        if(okBox){
+          e.preventDefault();
+          okBox.textContent='Đăng ký giữ suất ưu đãi 80% thành công cho '+(compInp?compInp.value.trim():'')+' (MST: '+(taxInp?taxInp.value.trim():'')+') — '+(sel?sel.value:'')+'.';
+          okBox.style.display='block';
+          startCooldown(COOLDOWN_SEC);
+          return;
+        }
+        isSending=true;
+        setBtn(true,'Đang gửi đăng ký...');
+        clearTimeout(sendGuardTimer);
+        sendGuardTimer=setTimeout(unlockSending,15000);
+      },true);
+    }
+  }
+  /* 6B. Smooth FAQ Accordion (Preview + WordPress Flatsome Sync + 0px Height Lock) */
+  var uxFaqWrap=document.querySelector('.ux-accordion');
+  var uxFaqItems=document.querySelectorAll('.ux-acc-item');
+  if(uxFaqWrap&&uxFaqItems.length){
+    function lockUxFaqHeight(){
+      var sumClosed=0,maxBody=0;
+      uxFaqItems.forEach(function(it){
+        var tr=it.querySelector('.ux-acc-trigger');
+        var bi=it.querySelector('.ux-acc-body-inner');
+        if(tr)sumClosed+=tr.offsetHeight+2;
+        if(bi)maxBody=Math.max(maxBody,bi.scrollHeight);
+      });
+      var gap=12*(uxFaqItems.length-1);
+      uxFaqWrap.style.minHeight=Math.ceil(sumClosed+gap+maxBody)+'px';
+    }
+    lockUxFaqHeight();
+    window.addEventListener('resize',lockUxFaqHeight,{passive:true});
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(lockUxFaqHeight);
+    uxFaqItems.forEach(function(item){
+      var btn=item.querySelector('.ux-acc-trigger');
+      if(!btn)return;
+      btn.addEventListener('click',function(){
+        var willOpen=!item.classList.contains('is-open');
+        uxFaqItems.forEach(function(other){
+          other.classList.remove('is-open');
+          var ob=other.querySelector('.ux-acc-trigger');
+          if(ob)ob.setAttribute('aria-expanded','false');
+        });
+        if(willOpen){
+          item.classList.add('is-open');
+          btn.setAttribute('aria-expanded','true');
+        }
+      });
+    });
+  }
+  var wpFaqWrap=document.querySelector('.mp-v2.faq .accordion');
+  var wpFaqItems=document.querySelectorAll('.mp-v2.faq .accordion-item');
+  if(wpFaqWrap&&wpFaqItems.length){
+    function lockWpFaqHeight(){
+      var sumClosed=0,maxBody=0;
+      wpFaqItems.forEach(function(it){
+        var t=it.querySelector('.accordion-title');
+        var inner=it.querySelector('.accordion-inner');
+        if(t)sumClosed+=t.offsetHeight+2;
+        if(inner){
+          var prevD=inner.style.display,prevV=inner.style.visibility,prevP=inner.style.position;
+          if(getComputedStyle(inner).display==='none'){
+            inner.style.visibility='hidden';inner.style.position='absolute';inner.style.display='block';
+            maxBody=Math.max(maxBody,inner.offsetHeight);
+            inner.style.display=prevD;inner.style.visibility=prevV;inner.style.position=prevP;
+          }else{maxBody=Math.max(maxBody,inner.offsetHeight);}
+        }
+      });
+      wpFaqWrap.style.minHeight=Math.ceil(sumClosed+12*(wpFaqItems.length-1)+maxBody)+'px';
+    }
+    function syncWpFaq(){
+      wpFaqItems.forEach(function(it){
+        var t=it.querySelector('.accordion-title');
+        it.classList.toggle('is-open',!!(t&&t.classList.contains('active')));
+      });
+    }
+    syncWpFaq();
+    lockWpFaqHeight();
+    window.addEventListener('resize',lockWpFaqHeight,{passive:true});
+    wpFaqItems.forEach(function(it){
+      var t=it.querySelector('.accordion-title');
+      if(t)t.addEventListener('click',function(){setTimeout(syncWpFaq,20);});
+    });
+  }
+})();
+</script>
+[/ux_html]
